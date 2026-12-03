@@ -55,20 +55,46 @@ def estrai_dettaglio_capi_analitico(testo_dettaglio):
     return dettagli_capi
 
 
-def estrai_anagrafica(pdf):
-    pag1 = pdf.pages[0]
-    testo = pag1.extract_text() or ""
+RE_CUAA = r"C\.?U\.?A\.?A\.?\s*:?\s*([A-Z0-9]{11,16})"
+RE_CODICE_FISCALE = r"\b([A-Z]{6}\d{2}[A-Z]\d{2}[A-Z]\d{3}[A-Z])\b"
+RE_PARTITA_IVA = r"Partita\s*I\.?V\.?A\.?\s*:?\s*(\d{11})"
+
+
+def estrai_anagrafica(pdf, max_pagine=3):
+    """Estrae i dati anagrafici dalle prime pagine del fascicolo.
+
+    I pattern accettano le varianti piu' comuni di etichettatura
+    (CUAA, C.U.A.A., con o senza due punti) e in mancanza riconoscono
+    direttamente i formati di codice fiscale (16 caratteri) e partita IVA (11 cifre).
+    """
+    testo = ""
+    for pagina in pdf.pages[:max_pagine]:
+        testo += (pagina.extract_text() or "") + "\n"
 
     def trova_campo(pattern, default="N/D"):
         match = re.search(pattern, testo, re.IGNORECASE)
         return match.group(1).strip() if match else default
 
+    cuaa = trova_campo(RE_CUAA)
+    if cuaa == "N/D" or not re.fullmatch(r"[A-Z]{6}\d{2}[A-Z]\d{2}[A-Z]\d{3}[A-Z]", cuaa):
+        cuaa_cf = trova_campo(RE_CODICE_FISCALE, "")
+        if cuaa_cf:
+            cuaa = cuaa_cf
+
+    partita_iva = trova_campo(RE_PARTITA_IVA)
+    if partita_iva == "N/D":
+        partita_iva = trova_campo(r"\b(\d{11})\b")
+
+    denominazione = trova_campo(r"(?:Denominazione|Ragione\s+sociale|Ditta|Titolare)\s*:?\s*(.{2,80}?)(?=\s*\||\s*CUAA|\s*Partita|\s*C\.?U\.?A\.?A|\n|$)")
+    indirizzo = trova_campo(r"(?:Indirizzo|Sede|Residenza)\s*:?\s*(.{2,120}?)(?=\s*\||\s*PEC|\s*Mail|\s*Telefono|\n|$)")
+    comune = trova_campo(r"(?:COMUNE|Comune)\s*:?\s*\n?([A-Z'][A-Za-z' ]+)\n") or trova_campo(r"(?:Comune)\s*:?\s*([A-Z'][A-Za-z' ]{2,40})")
+
     return {
-        "cuaa": trova_campo(r"CUAA\s*:\s*([A-Z0-9]+)"),
-        "partita_iva": trova_campo(r"Partita IVA\s*:\s*(\d+)"),
-        "denominazione": trova_campo(r"Denominazione\s*:\s*(.*?)(?=\n|Forma giuridica)"),
-        "indirizzo": trova_campo(r"Indirizzo\s*:\s*(.*?)(?=\n|PEC|Mail|Telefono)"),
-        "comune": trova_campo(r"COMUNE\s*\n(.*?)\n")
+        "cuaa": cuaa,
+        "partita_iva": partita_iva,
+        "denominazione": denominazione,
+        "indirizzo": indirizzo,
+        "comune": comune
     }
 
 
@@ -304,13 +330,29 @@ def estrai_dati_fascicolo(file_path):
     with pdfplumber.open(file_path) as pdf:
         anag = estrai_anagrafica(pdf)
         if not anag or (anag.get("cuaa") == "N/D" and anag.get("partita_iva") == "N/D"):
-            raise DatiMancantiError("Non sono stati trovati dati anagrafici validi (CUAA o Partita IVA)")
+            testo_prima = (pdf.pages[0].extract_text() or "").strip() if pdf.pages else ""
+            if len(testo_prima) < 40:
+                raise DatiMancantiError(
+                    "Il fascicolo sembra scansionato (nessun testo estraibile): serve una versione "
+                    "con testo selezionabile oppure l'attivazione dell'OCR."
+                )
+            anteprima = re.sub(r"\s+", " ", testo_prima)[:300]
+            raise DatiMancantiError(
+                "Non sono stati trovati dati anagrafici validi (CUAA o Partita IVA). "
+                f"Diagnostica: pagine={len(pdf.pages)}, caratteri prima pagina={len(testo_prima)}. "
+                f"Inizio del testo rilevato: {anteprima!r}."
+            )
 
         zoo = estrai_composizione_zootecnica(pdf)
         appz = estrai_piano_coltivazione(pdf)
 
     if not appz:
-        raise DatiMancantiError("Non sono state trovate particelle catastali nel fascicolo")
+        raise DatiMancantiError(
+            "Non sono state trovate particelle catastali nel fascicolo (sezione "
+            f"'{HEADER_PIANO}' non individuata). Verifica di aver caricato il Fascicolo "
+            "Aziendale completo: se hai caricato la Scheda di Rilevazione Dati, usa il tab "
+            "'Acquisizione della scheda compilata'."
+        )
 
     return {
         "anagrafica": anag,
