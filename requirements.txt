@@ -9,3 +9,9 @@ fpdf2>=2.7.9
 
 # Interfaccia web
 gradio>=4.0.0
+
+# OCR per l'acquisizione della scheda compilata/scansionata (opzionale;
+# richiede Tesseract-OCR con lingua italiana e poppler-utils installati)
+# pytesseract>=0.3.10
+# pdf2image>=1.17.0
+# Pillow>=10.0.0

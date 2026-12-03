@@ -4,6 +4,9 @@ Applicazione in due fasi:
 
 - **Fase 1 - Scheda di Rilevazione Dati**: genera la scheda del progetto di consulenza
   finanziaria *"Dare credito all'idea"*, integrando il **Rapporto Tecnico Check Up 2A.11.1**.
+- **Fase 2a - Acquisizione scheda compilata**: acquisisce la scheda compilata e scansionata
+  (PDF o immagine), ne verifica la completezza secondo la checklist di consegna e genera il
+  **business plan precompilato** (JSON) con i dati utilizzabili.
 - **Fase 2 - Analisi Business Plan**: analizza il business plan secondo la metodologia
   **BPOL (Business Plan On Line ISMEA/ABI)**, di cui replica i quadri riclassificati e gli
   indicatori economico-finanziari (vedi [docs/bpol/struttura_bpol.md](docs/bpol/struttura_bpol.md)).
@@ -16,6 +19,33 @@ L'applicazione carica il **Fascicolo Aziendale** in PDF, estrae i dati con le fu
 strutturate nel repository [`Consulenza`](https://github.com/mnatali74/Consulenza)
 (estrazione anagrafica, composizione zootecnica e piano di coltivazione/particelle
 catastali con pdfplumber) e produce una scheda PDF precompilata.
+
+## Fase 2a - Acquisizione della scheda compilata
+
+Il tab "Acquisizione della scheda compilata" carica la scheda compilata e scansionata
+(PDF con testo o immagine; per gli scan è necessario Tesseract-OCR con la lingua italiana,
+dipendenze opzionali commentate in `requirements.txt`) e produce:
+
+- **verifica della checklist di consegna**: Sezioni A-B verificate, Sezione C completata su
+  3 anni, Sezione D con CRIF, Sezione E, check up 2A.11.1 (esito OK / Parziale / Da completare)
+- **dati utilizzabili**: anagrafica, superfici e colture, consuntivi 3 anni (ricavi, contributi,
+  costi, EBITDA, risultato netto), posizioni debitorie D1, CRIF, importi richiesti e rata
+  sostenibile (Sezione E)
+- **business plan precompilato** (`BP_Precompilato.json`): scheletro a 3 anni con consuntivi
+  riproiettati (crescita configurabile), debiti dalla Sezione D1, investimento dalla Sezione E;
+  i campi non ricavabili dalla scheda restano a 0 e segnalati come "da completare"
+
+Uso da codice:
+
+```python
+from acquisizione_scheda import analizza_scheda_compilata
+from business_plan import analizza_business_plan
+
+report = analizza_scheda_compilata("Scheda_Compilata.pdf")
+for voce in report["checklist"]:
+    print(voce["voce"], "->", voce["esito"])
+risultati = analizza_business_plan(report["bp_precompilato"])
+```
 
 ## Fase 2 - Analisi Business Plan (BPOL)
 

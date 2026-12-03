@@ -19,6 +19,10 @@ import os
 import gradio as gr
 import pandas as pd
 
+from acquisizione_scheda import (
+    SchedaNonLeggibileError,
+    analizza_scheda_compilata,
+)
 from business_plan import (
     SCHEMA_CE,
     analizza_business_plan,
@@ -173,6 +177,56 @@ def analizza_bp_ui(file_json):
         return [errore] + [vuoto] * 9
 
 
+def acquisisci_scheda_ui(file_scheda):
+    try:
+        report = analizza_scheda_compilata(file_scheda.name)
+
+        checklist_df = pd.DataFrame(
+            [[v["voce"], v["esito"], v["dettaglio"]] for v in report["checklist"]],
+            columns=["Checklist di consegna", "Esito", "Dettaglio"],
+        )
+
+        c = report["sezione_c"]
+        d = report["sezione_d"]
+        e = report["sezione_e"]
+        dati_df = pd.DataFrame(
+            [
+                ["Anagrafica (Sezione A)", f"{report['anagrafica'].get('denominazione') or 'N/D'} - CUAA: {report['anagrafica'].get('cuaa') or 'N/D'}"],
+                ["Superficie riscontrata (Sezione B)", f"{report['sezione_b'].get('superficie_totale_ha') or 'N/D'} ha"],
+                ["Colture rilevate (Sezione B)", str(len(report['sezione_b'].get('colture', []))) + " utilizzi"],
+                ["Ricavi/PLV 3 anni (Sezione C)", str(c.get("ricavi", []))],
+                ["Costi totali 3 anni (Sezione C)", str(c.get("costi_totali", []))],
+                ["EBITDA 3 anni (Sezione C)", str(c.get("ebitda", []))],
+                ["Posizioni debitorie D1 (Sezione D)", str(len(d.get("mutui", []))) + " posizioni"],
+                ["CRIF (Sezione D3)", d.get("crif_data") or "da acquisire"],
+                ["Importo richiesto (Sezione E)", f"{e.get('importo_richiesto') or 'N/D'} EUR"],
+                ["Investimento previsto (Sezione E)", f"{e.get('investimento_previsto') or 'N/D'} EUR"],
+                ["Rata sostenibile (Sezione E)", f"{e.get('rata_sostenibile_mensile') or 'N/D'} EUR/mese"],
+                ["Check up 2A.11.1", "compilato" if report["checkup"]["checkup_compilato"] else "da completare"],
+            ],
+            columns=["Dato", "Valore rilevato"],
+        )
+
+        percorso_json = "BP_Precompilato.json"
+        with open(percorso_json, "w", encoding="utf-8") as f:
+            json.dump(report["bp_precompilato"], f, ensure_ascii=False, indent=2)
+
+        n_ok = sum(1 for v in report["checklist"] if v["esito"] == "OK")
+        messaggio = (
+            f"✅ **Scheda acquisita e analizzata.** Checklist: {n_ok}/{len(report['checklist'])} voci OK.\n\n"
+            "Il business plan precompilato (JSON) e' pronto per il download e puo' essere "
+            "caricato nel tab \"Fase 2 - Analisi Business Plan\". I campi non ricavabili "
+            "dalla scheda restano a 0 e sono segnalati come _da completare_."
+        )
+        return messaggio, checklist_df, dati_df, percorso_json
+    except SchedaNonLeggibileError as e:
+        vuoto = pd.DataFrame()
+        return f"❌ **Scheda non leggibile:** {str(e)}", vuoto, vuoto, None
+    except Exception as e:
+        vuoto = pd.DataFrame()
+        return f"❌ **Errore:** {str(e)}", vuoto, vuoto, None
+
+
 with gr.Blocks(title="Analisi Economica - Scheda e Business Plan", theme=gr.themes.Soft()) as app:
     gr.Markdown(
         """
@@ -230,9 +284,35 @@ with gr.Blocks(title="Analisi Economica - Scheda e Business Plan", theme=gr.them
     gr.Markdown(
         """
         ---
+        # 📥 Fase 2a - Acquisizione della scheda compilata e precompilazione del Business Plan
+        Carica la **scheda di rilevazione compilata e scansionata** (PDF o immagine). L'app la
+        acquisisce (OCR automatico se necessario), verifica la completezza secondo la
+        **checklist di consegna** (Sezioni A-B, C su 3 anni, D con CRIF, E, check up 2A.11.1),
+        individua i **dati utilizzabili** e genera il **business plan precompilato** (JSON)
+        da caricare nel tab successivo.
+        """
+    )
+
+    input_scheda = gr.File(label="📥 Scheda di rilevazione compilata (PDF o immagine)",
+                           file_types=[".pdf", ".png", ".jpg", ".jpeg", ".webp", ".tif", ".tiff"])
+    btn_acquisisci = gr.Button("▶️ Analizza scheda e precompila Business Plan", variant="primary")
+    scheda_status = gr.Markdown("⏳ *In attesa della scheda compilata...*")
+    checklist_out = gr.Dataframe(label="✅ Checklist di consegna", interactive=False)
+    dati_out = gr.Dataframe(label="📊 Dati utilizzabili per il business plan", interactive=False)
+    bp_json_out = gr.File(label="📥 Business plan precompilato (JSON)")
+
+    btn_acquisisci.click(
+        fn=acquisisci_scheda_ui,
+        inputs=[input_scheda],
+        outputs=[scheda_status, checklist_out, dati_out, bp_json_out],
+    )
+
+    gr.Markdown(
+        """
+        ---
         # 📊 Fase 2 - Analisi Business Plan (metodologia BPOL ISMEA/ABI)
-        Carica il business plan in JSON (schemi CE, stato patrimoniale, cash flow e servizio
-        del debito per esercizio; vedi `modello_bp_demo.json`). L'app ricalcola i quadri
+        Carica il business plan in JSON (quello precompilato dalla scheda oppure uno proprio;
+        schema di riferimento `modello_bp_demo.json`). L'app ricalcola i quadri
         riclassificati BPOL, gli indicatori economico-finanziari e l'esito "Migliora/Non migliora"
         rispetto alle soglie (configurabili in `business_plan.SOGLIE_DEFAULT`).
         """
