@@ -145,7 +145,7 @@ def estrai_composizione_zootecnica(pdf):
             dettaglio_capi_lista = estrai_dettaglio_capi_analitico(t_riga_pulita)
             str_dettaglio_capi = (
                 " | ".join([f"{item['categoria_capo']}: {item['quantita']}" for item in dettaglio_capi_lista])
-                if dettagli_capi_lista else "Nessun dettaglio specificato"
+                if dettaglio_capi_lista else "Nessun dettaglio specificato"
             )
 
             dataset_zootecnia.append({
