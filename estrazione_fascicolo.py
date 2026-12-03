@@ -8,6 +8,7 @@ aggregati necessari alla Scheda di Rilevazione Dati.
 """
 
 import re
+from collections import Counter
 
 import pdfplumber
 
@@ -97,11 +98,19 @@ def estrai_anagrafica(pdf, max_pagine=3):
     pec = trova_campo(r"PEC\s*:?\s*([\w.\-]+@[\w.\-]+)")
     mail = trova_campo(r"(?:Mail|E-?mail)\s*:?\s*([\w.\-]+@[\w.\-]+)")
     telefono = trova_campo(r"(?:Telefono|Tel\.?|Cellulare)\s*:?\s*(\+?[\d\s/.]{6,20}?)(?=\s*\||\s*Mail|\s*PEC|\s*Fax|\n|$)")
-    ateco = trova_campo(r"(?:Codice\s*)?ATECO\s*:?\s*([A-Z0-9.]{2,15})")
-    ote = trova_campo(r"\bOTE\s*:?\s*([A-Z0-9]{2,15})")
+    ateco = trova_campo(r"ATECO\)?\s*:?\s*([0-9]{2}[.\-][0-9]{2}[.\-][0-9]{2})") or \
+        trova_campo(r"(?:Codice\s*)?ATECO\s*:?\s*([A-Z0-9.]{2,15})")
+    ote = trova_campo(r"\bOTE\s*:\s*([A-Z0-9]{2,15})")
     data_inizio = trova_campo(r"(?:Data\s*)?Inizio\s+attivit[a\u00e0]'?\s*:?\s*(\d{2}/\d{2}/\d{4})")
+    if data_inizio == "N/D":
+        data_inizio = trova_campo(r"Data\s+inizio\s*:?\s*(\d{2}/\d{2}/\d{4})")
     matricola_inps = trova_campo(r"Matricola\s*INPS\s*:?\s*([A-Z0-9]{5,20})")
-    mandato_caa = trova_campo(r"(?:Mandato\s*CAA|Mandatario\s*CAA|CAA)\s*:?\s*(.{2,60}?)(?=\s*\||\n|$)")
+    mandato_caa = "N/D"
+    for m in re.finditer(r"\bMandato\b\s*:?\s*([^\n|]+)", testo, re.IGNORECASE):
+        val = m.group(1).strip()
+        if val and not re.fullmatch(r"\d{2}/\d{2}/\d{4}", val):
+            mandato_caa = val[:60]
+            break
 
     return {
         "cuaa": cuaa,
@@ -187,10 +196,135 @@ def estrai_composizione_zootecnica(pdf):
 RE_DATA = r"\d{2}/\d{2}/\d{4}"
 RE_CANONE = r"(\d{1,3}(?:\.\d{3})*(?:,\d{2})?)\s*(?:EUR|\u20ac|euro)"
 RE_CANONE_LABEL = r"Canone\s*:?\s*(\d{1,3}(?:\.\d{3})*(?:,\d{2})?)"
+RE_RIGA_PARTICELLA = re.compile(
+    r"^(\d+)\)\s*(.+?)\s+"
+    r"(\d{2}/\d{2}/\d{4})(?:\s+(\d{2}/\d{2}/\d{4}))?\s+"
+    r"(\d{2},\d{2},\d{2})\s+(\d{2},\d{2},\d{2})\s+(\d{2},\d{2},\d{2})\s*$"
+)
+FORME_CONDUZIONE = ("AFFITTO", "PROPRIETA", "COMODATO", "USO", "RISERVA", "CONCESSIONE", "ALTRO")
 
 
-def estrai_affitti(pdf):
-    """Estrae i contratti di affitto (in essere o scaduti) dal fascicolo.
+def _parse_riga_particella(riga):
+    """Analizza una riga dell'Elenco delle particelle catastali.
+
+    Formato: N)COMUNE [SEZ] FOGLIO PARTICELLA [SUB] FORMA PROPRIETARIO [SI|NO]
+    DATA_INIZIO [DATA_FINE] SUP_CATASTALE SUP_GRAFICA SUP_CONDOTTA.
+    """
+    match = RE_RIGA_PARTICELLA.match(riga.strip())
+    if not match:
+        return None
+    inizio = match.group(3)
+    fine = match.group(4) or ""
+    superficie_ha = converti_superficie(match.group(7))
+
+    corpo = re.sub(r"^\d+\)\s*", "", riga[:match.start(3)].strip())
+    token = corpo.split()
+    if token and token[-1] in ("SI", "NO"):
+        token.pop()
+
+    idx_forma = None
+    for i, t in enumerate(token):
+        if t.upper().rstrip("'") in FORME_CONDUZIONE:
+            idx_forma = i
+            break
+    forma = token[idx_forma].rstrip("'") if idx_forma is not None else "N/D"
+
+    numerici = [i for i, t in enumerate(token[:idx_forma if idx_forma is not None else len(token)]) if t.isdigit()]
+    if len(numerici) < 2:
+        return None
+    comune = " ".join(token[:numerici[0]]).strip()
+    foglio = token[numerici[-2]]
+    particella = token[numerici[-1]]
+
+    proprietario = ""
+    if idx_forma is not None:
+        proprietario = " ".join(t for t in token[idx_forma + 1:] if not t.isdigit()).strip()
+
+    return {
+        "comune": comune,
+        "foglio": foglio,
+        "particella": particella,
+        "forma": forma,
+        "proprietario": proprietario,
+        "inizio": inizio,
+        "fine": fine,
+        "superficie_ha": superficie_ha,
+    }
+
+
+def estrai_contratti_affitto(pdf):
+    """Raggruppa le particelle catastali in contratti di conduzione.
+
+    Un contratto e' l'insieme delle particelle (comune, foglio, particella)
+    con stesso proprietario, forma di conduzione, protocollo AGEA e date
+    di inizio/fine identiche. Restituisce un contratto per gruppo con n.
+    particelle e superficie condotta totale.
+    """
+    righe = []
+    in_sezione = False
+    protocollo_corr = ""
+    for pagina in pdf.pages:
+        testo = pagina.extract_text() or ""
+        if "ELENCO DELLE PARTICELLE CATASTALI" in testo.upper():
+            in_sezione = True
+        if not in_sezione:
+            continue
+        for riga in testo.split("\n"):
+            riga_s = riga.strip()
+            if not riga_s:
+                continue
+            if riga_s.upper().startswith(("SEGNALAZIONI", "VINCOLI", "ELENCO DEI FABBRICATI", "FABBRICATI")):
+                in_sezione = False
+                break
+            if re.match(r"^AGEA\.[A-Z0-9.\-]+\s*$", riga_s):
+                protocollo_corr = riga_s
+                for r in righe:
+                    if not r["protocollo"]:
+                        r["protocollo"] = protocollo_corr
+                continue
+            parsed = _parse_riga_particella(riga_s)
+            if parsed:
+                parsed["protocollo"] = ""
+                righe.append(parsed)
+    for r in righe:
+        if not r["protocollo"]:
+            r["protocollo"] = protocollo_corr
+
+    gruppi = {}
+    for r in righe:
+        chiave = (r["protocollo"] or r["comune"], r["forma"], r["inizio"], r["fine"])
+        g = gruppi.setdefault(chiave, {"righe": [], "comuni": []})
+        g["righe"].append(r)
+        if r["comune"] not in g["comuni"]:
+            g["comuni"].append(r["comune"])
+
+    contratti = {}
+    for (protocollo, forma, inizio, fine), g in gruppi.items():
+        proprietari = Counter(r["proprietario"] for r in g["righe"] if r["proprietario"])
+        controparte = proprietari.most_common(1)[0][0] if proprietari else ""
+        particelle = [f"{r['comune']}/{r['foglio']}/{r['particella']}" for r in g["righe"]]
+        contratti[(protocollo, forma, inizio, fine)] = {
+            "protocollo": protocollo,
+            "forma": forma,
+            "controparte": controparte,
+            "comuni": ", ".join(g["comuni"]),
+            "inizio": inizio,
+            "fine": fine,
+            "canone": "",
+            "n_particelle": len(g["righe"]),
+            "superficie_ha": round(sum(r["superficie_ha"] for r in g["righe"]), 2),
+            "particelle": particelle,
+        }
+
+    risultato = list(contratti.values())
+    for c in risultato:
+        c["particelle_str"] = ", ".join(c["particelle"][:15]) + (" ..." if len(c["particelle"]) > 15 else "")
+    risultato.sort(key=lambda c: (c["forma"] != "AFFITTO", c["protocollo"]))
+    return risultato
+
+
+def _estrai_affitti_testo(pdf):
+    """Fallback testuale per fascicoli senza elenco particelle strutturato.
 
     Individua le sezioni di conduzione/affitto del fascicolo e ricava
     da ciascuna riga protocollo, comuni, date di inizio/fine e canone annuo.
@@ -231,6 +365,13 @@ def estrai_affitti(pdf):
                 "canone": match_canone.group(1) if match_canone else "",
             })
     return contratti
+
+
+def estrai_affitti(pdf):
+    """Estrae i contratti di conduzione: prima dall'elenco particelle,
+    poi (in mancanza) con la scansione testuale delle sezioni affitti."""
+    contratti = estrai_contratti_affitto(pdf)
+    return contratti if contratti else _estrai_affitti_testo(pdf)
 
 
 def converti_superficie(sup_str):

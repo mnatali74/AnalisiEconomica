@@ -211,21 +211,28 @@ def genera_scheda(dati, out_path="Scheda_Rilevazione_Dati.pdf",
     affitti = dati.get("affitti", [])
     righe_affitti = [
         [str(i + 1), a.get("protocollo", ""), a.get("forma", ""), a.get("controparte", ""),
-         a.get("comuni", ""), a.get("inizio", ""), a.get("fine", ""), a.get("canone", ""), CB]
+         a.get("comuni", ""), a.get("inizio", ""), a.get("fine", ""),
+         str(a["n_particelle"]) if a.get("n_particelle") else "",
+         f"{a['superficie_ha']:.2f}" if a.get("superficie_ha") else "",
+         a.get("canone", ""), CB]
         for i, a in enumerate(affitti)
     ]
     n_libere = max(4 - len(righe_affitti), 2)
-    righe_affitti += [[str(len(righe_affitti) + i + 1), "", "", "", "", "", "", "", CB] for i in range(n_libere)]
-    _tabella(pdf, ["#", "Protocollo AGEA", "Forma", "Controparte / Proprietario", "Comuni", "Inizio", "Fine", "Canone annuo (EUR)", "Verif."],
-             righe_affitti, [8, 32, 18, 40, 30, 16, 16, 22, 14])
+    righe_affitti += [[str(len(righe_affitti) + i + 1), "", "", "", "", "", "", "", "", "", CB] for i in range(n_libere)]
+    _tabella(pdf, ["#", "Protocollo AGEA", "Forma", "Proprietario / Controparte", "Comune", "Inizio", "Fine",
+                   "N. part.", "Sup. (ha)", "Canone (EUR)", "Verif."],
+             righe_affitti, [7, 30, 16, 30, 26, 15, 15, 12, 14, 16, 9])
     if not affitti:
         pdf.linea_liberi("Nessun contratto di affitto individuato nel fascicolo: inserire i contratti in essere "
                          "o scaduti nell'ultimo anno (protocollo, controparte, comuni, date, canone).")
+    sup_affitto = sum(a["superficie_ha"] for a in affitti if a.get("forma", "").upper().startswith("AFFITTO"))
+    sup_proprieta = sum(a["superficie_ha"] for a in affitti if a.get("forma", "").upper().startswith("PROPRIETA"))
     pdf.linea_checkbox(
         f"Conduzione: {CB} proprieta'   {CB} affitto   {CB} comodato   {CB} altra forma.   "
         "Contratti in scadenza nei prossimi 24 mesi (fattore di rischio continuita' produttiva): ______________________"
     )
-    pdf.linea_liberi("Superficie totale in affitto ________ ha; in proprieta' ________ ha; canoni annui complessivi ________ EUR "
+    pdf.linea_liberi(f"Superficie totale in affitto {sup_affitto:.2f} ha; in proprieta' {sup_proprieta:.2f} ha; "
+                     "canoni annui complessivi ________ EUR "
                      "(voce di costo rilevante per conto economico e cash flow del business plan).")
 
     # ------------------------------------------------------------------ SEZIONE C
