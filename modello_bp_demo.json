@@ -1,0 +1,199 @@
+{
+  "anni": [
+    {
+      "etichetta": "Anno 1",
+      "contabilita": {
+        "ricavi_vendite": 164000,
+        "rimanenze_finali": 8000,
+        "rimanenze_iniziali": 6000,
+        "altri_ricavi": 12000,
+        "costi_materie_prime": 42000,
+        "altri_costi_operativi": 18000,
+        "spese_generali": 9000,
+        "salari_stipendi": 14000,
+        "oneri_sociali": 4200,
+        "accantonamento_tfr": 900,
+        "ammortamenti": 22000,
+        "ricavi_non_caratteristici": 1500,
+        "costi_non_caratteristici": 800,
+        "interessi_attivi": 100,
+        "interessi_passivi": 9500,
+        "proventi_straordinari": 0,
+        "oneri_straordinari": 0,
+        "imposte": 2500
+      },
+      "impieghi": {
+        "terreni": 180000,
+        "impianti_fabbricati": 60000,
+        "piantagioni": 12000,
+        "macchine_attrezzature": 45000,
+        "immobilizzazioni_immateriali": 0,
+        "immobilizzazioni_finanziarie": 0,
+        "rimanenze_finali": 8000,
+        "crediti_clienti": 6000,
+        "altri_crediti": 2000,
+        "liquidita_differite": 0,
+        "banca": 4000,
+        "cassa": 1000
+      },
+      "fonti": {
+        "debiti_brevi_fornitori": 14000,
+        "altri_debiti_brevi": 2000,
+        "debiti_medi_lunghi": 26000,
+        "mutui": 120000,
+        "fondo_tfr": 4500,
+        "capitale": 140000,
+        "riserve": 8000,
+        "utile_esercizio": 3500
+      },
+      "cash_flow": {
+        "risultato_economico": 18300,
+        "variazione_crediti": -500,
+        "variazione_debiti_commerciali": 300,
+        "variazione_rimanenze": -800,
+        "investimenti": 30000,
+        "disinvestimenti": 0,
+        "aiuti_pubblici": 6000,
+        "prelievo_utile": 3000,
+        "versamenti_capitale": 0,
+        "nuovi_finanziamenti": 20000,
+        "rimborsi_capitale": -10000,
+        "interessi": -9500
+      },
+      "servizio_debito": {
+        "quota_capitale": 10000,
+        "interessi": 9500
+      }
+    },
+    {
+      "etichetta": "Anno 2",
+      "contabilita": {
+        "ricavi_vendite": 186000,
+        "rimanenze_finali": 9000,
+        "rimanenze_iniziali": 8000,
+        "altri_ricavi": 12000,
+        "costi_materie_prime": 45000,
+        "altri_costi_operativi": 19000,
+        "spese_generali": 9200,
+        "salari_stipendi": 14500,
+        "oneri_sociali": 4400,
+        "accantonamento_tfr": 900,
+        "ammortamenti": 24000,
+        "ricavi_non_caratteristici": 1500,
+        "costi_non_caratteristici": 700,
+        "interessi_attivi": 100,
+        "interessi_passivi": 8600,
+        "proventi_straordinari": 0,
+        "oneri_straordinari": 0,
+        "imposte": 3000
+      },
+      "impieghi": {
+        "terreni": 180000,
+        "impianti_fabbricati": 58000,
+        "piantagioni": 12500,
+        "macchine_attrezzature": 48000,
+        "immobilizzazioni_immateriali": 0,
+        "immobilizzazioni_finanziarie": 0,
+        "rimanenze_finali": 9000,
+        "crediti_clienti": 6500,
+        "altri_crediti": 2000,
+        "liquidita_differite": 0,
+        "banca": 5000,
+        "cassa": 1500
+      },
+      "fonti": {
+        "debiti_brevi_fornitori": 13500,
+        "altri_debiti_brevi": 2000,
+        "debiti_medi_lunghi": 30000,
+        "mutui": 112000,
+        "fondo_tfr": 5200,
+        "capitale": 145000,
+        "riserve": 10500,
+        "utile_esercizio": 4300
+      },
+      "cash_flow": {
+        "risultato_economico": 20300,
+        "variazione_crediti": -500,
+        "variazione_debiti_commerciali": 200,
+        "variazione_rimanenze": -1000,
+        "investimenti": 25000,
+        "disinvestimenti": 2000,
+        "aiuti_pubblici": 5000,
+        "prelievo_utile": 3500,
+        "versamenti_capitale": 5000,
+        "nuovi_finanziamenti": 15000,
+        "rimborsi_capitale": -15000,
+        "interessi": -8600
+      },
+      "servizio_debito": {
+        "quota_capitale": 15000,
+        "interessi": 8600
+      }
+    },
+    {
+      "etichetta": "Anno 3",
+      "contabilita": {
+        "ricavi_vendite": 205000,
+        "rimanenze_finali": 9500,
+        "rimanenze_iniziali": 9000,
+        "altri_ricavi": 13000,
+        "costi_materie_prime": 48000,
+        "altri_costi_operativi": 19500,
+        "spese_generali": 9400,
+        "salari_stipendi": 15000,
+        "oneri_sociali": 4600,
+        "accantonamento_tfr": 900,
+        "ammortamenti": 25000,
+        "ricavi_non_caratteristici": 1600,
+        "costi_non_caratteristici": 700,
+        "interessi_attivi": 120,
+        "interessi_passivi": 7800,
+        "proventi_straordinari": 0,
+        "oneri_straordinari": 0,
+        "imposte": 3400
+      },
+      "impieghi": {
+        "terreni": 180000,
+        "impianti_fabbricati": 56000,
+        "piantagioni": 13000,
+        "macchine_attrezzature": 50000,
+        "immobilizzazioni_immateriali": 0,
+        "immobilizzazioni_finanziarie": 0,
+        "rimanenze_finali": 9500,
+        "crediti_clienti": 7000,
+        "altri_crediti": 2000,
+        "liquidita_differite": 0,
+        "banca": 6000,
+        "cassa": 2000
+      },
+      "fonti": {
+        "debiti_brevi_fornitori": 13000,
+        "altri_debiti_brevi": 2000,
+        "debiti_medi_lunghi": 32000,
+        "mutui": 104000,
+        "fondo_tfr": 5900,
+        "capitale": 150000,
+        "riserve": 13500,
+        "utile_esercizio": 5100
+      },
+      "cash_flow": {
+        "risultato_economico": 22200,
+        "variazione_crediti": -500,
+        "variazione_debiti_commerciali": 200,
+        "variazione_rimanenze": -500,
+        "investimenti": 20000,
+        "disinvestimenti": 2000,
+        "aiuti_pubblici": 4000,
+        "prelievo_utile": 4000,
+        "versamenti_capitale": 5000,
+        "nuovi_finanziamenti": 10000,
+        "rimborsi_capitale": -18000,
+        "interessi": -7800
+      },
+      "servizio_debito": {
+        "quota_capitale": 18000,
+        "interessi": 7800
+      }
+    }
+  ]
+}

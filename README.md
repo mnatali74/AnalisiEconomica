@@ -1,12 +1,78 @@
-# AnalisiEconomica - Scheda di Rilevazione Dati
+# AnalisiEconomica - Scheda di Rilevazione Dati e Analisi Business Plan
 
-Applicazione che genera la **Scheda di Rilevazione Dati** del progetto di consulenza
-finanziaria *"Dare credito all'idea"*, integrando il **Rapporto Tecnico Check Up 2A.11.1**.
+Applicazione in due fasi:
+
+- **Fase 1 - Scheda di Rilevazione Dati**: genera la scheda del progetto di consulenza
+  finanziaria *"Dare credito all'idea"*, integrando il **Rapporto Tecnico Check Up 2A.11.1**.
+- **Fase 2a - Acquisizione scheda compilata**: acquisisce la scheda compilata e scansionata
+  (PDF o immagine), ne verifica la completezza secondo la checklist di consegna e genera il
+  **business plan precompilato** (JSON) con i dati utilizzabili.
+- **Fase 2 - Analisi Business Plan**: analizza il business plan secondo la metodologia
+  **BPOL (Business Plan On Line ISMEA/ABI)**, di cui replica i quadri riclassificati e gli
+  indicatori economico-finanziari (vedi [docs/bpol/struttura_bpol.md](docs/bpol/struttura_bpol.md)).
+
+Nota: il BPOL è un applicativo web proprietario ISMEA (non open source); la fase 2 ne
+riimplementa autonomamente gli schemi partendo dalla documentazione metodologica pubblica
+scaricata in `docs/bpol/`.
 
 L'applicazione carica il **Fascicolo Aziendale** in PDF, estrae i dati con le funzioni
 strutturate nel repository [`Consulenza`](https://github.com/mnatali74/Consulenza)
 (estrazione anagrafica, composizione zootecnica e piano di coltivazione/particelle
 catastali con pdfplumber) e produce una scheda PDF precompilata.
+
+## Fase 2a - Acquisizione della scheda compilata
+
+Il tab "Acquisizione della scheda compilata" carica la scheda compilata e scansionata
+(PDF con testo o immagine; per gli scan è necessario Tesseract-OCR con la lingua italiana,
+dipendenze opzionali commentate in `requirements.txt`) e produce:
+
+- **verifica della checklist di consegna**: Sezioni A-B verificate, Sezione C completata su
+  3 anni, Sezione D con CRIF, Sezione E, check up 2A.11.1 (esito OK / Parziale / Da completare)
+- **dati utilizzabili**: anagrafica, superfici e colture, consuntivi 3 anni (ricavi, contributi,
+  costi, EBITDA, risultato netto), posizioni debitorie D1, CRIF, importi richiesti e rata
+  sostenibile (Sezione E)
+- **business plan precompilato** (`BP_Precompilato.json`): scheletro a 3 anni con consuntivi
+  riproiettati (crescita configurabile), debiti dalla Sezione D1, investimento dalla Sezione E;
+  i campi non ricavabili dalla scheda restano a 0 e segnalati come "da completare"
+
+Uso da codice:
+
+```python
+from acquisizione_scheda import analizza_scheda_compilata
+from business_plan import analizza_business_plan
+
+report = analizza_scheda_compilata("Scheda_Compilata.pdf")
+for voce in report["checklist"]:
+    print(voce["voce"], "->", voce["esito"])
+risultati = analizza_business_plan(report["bp_precompilato"])
+```
+
+## Fase 2 - Analisi Business Plan (BPOL)
+
+Il tab "Analisi Business Plan" carica un business plan in JSON (vedi `modello_bp_demo.json`)
+e produce:
+
+- **Conto economico a valore aggiunto** scalare (PLV, VA, MOL, RO, risultato lordo, reddito netto)
+- **Stato patrimoniale riclassificato** a sezioni contrapposte con verifica di quadratura
+- **Cash flow annuale** per aree (operativa, patrimoniale, finanziaria)
+- **Indicatori economico-finanziari**: ROE, ROI, VA/PLV, MOL/PLV, autofinanziamento,
+  indebitamento, margine strutturale, liquidità corrente, DSCR
+- **Valutazione"Migliora/Non migliora"** rispetto a soglie configurabili (`business_plan.SOGLIE_DEFAULT`)
+
+Uso da codice:
+
+```python
+import json
+from business_plan import analizza_business_plan
+
+piano = json.load(open("modello_bp_demo.json"))
+risultati = analizza_business_plan(piano)
+print(risultati[0]["indici"])
+```
+
+La struttura completa dei quadri e degli indici BPOL è documentata in
+[docs/bpol/struttura_bpol.md](docs/bpol/struttura_bpol.md), con i documenti
+fonte ISMEA/Rete PAC in `docs/bpol/`.
 
 ## Struttura della scheda generata
 

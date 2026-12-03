@@ -1,0 +1,2313 @@
+[PAGE 1]
+versione 1.4
+[PAGE 2]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+Info sul manuale
+Il presente manuale è dedicato all’utilizzo del servizio web BPOL-RRN ed è stato
+realizzato per offrire una guida analitica alla compilazione delle maschere.
+Si consiglia di leggere il presente manuale prima di utilizzare il servizio.
+Icone informative
+Nota: indica suggerimenti per l’uso
+Info: indica informazioni aggiuntive
+Attenzione: indica operazioni che potrebbero causare errori
+1
+[PAGE 3]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+INDICE
+PARTE I - UNA PANORAMICA SUL BPOL .................................................................. 3
+Scheda HOME ........................................................................................................................................... 4
+Scheda RELAZIONE .................................................................................................................................... 6
+Scheda RISULTATI. .................................................................................................................................... 7
+Strumenti e funzione di Conferma BPOL .................................................................................................. 7
+Assistenza e Guida rapida ......................................................................................................................... 9
+PARTE II - GUIDA ANALITICA ALLE MASCHERE ...................................................... 10
+Consistenze Aziendali ........................................................................................... 10
+Dati catastali ........................................................................................................................................... 10
+Utilizzo SAU ............................................................................................................................................. 10
+Conto Economico consuntivo e Stato Patrimoniale consuntivo ............................................................. 11
+Debiti finanziari ....................................................................................................................................... 11
+Menu - Immobilizzazioni ......................................................................................................................... 14
+Progetto Previsto .................................................................................................. 17
+Menu - piano degli investimenti ............................................................................................................. 17
+Agevolazione ........................................................................................................................................... 18
+Piano di copertura .................................................................................................................................. 18
+Performance ........................................................................................................................................... 19
+Gestione Caratteristica ......................................................................................... 20
+Menu - Ricavi .......................................................................................................................................... 22
+Menu - Costi per materie prime ............................................................................................................. 35
+Menu - Altri costi .................................................................................................................................... 44
+Crediti v/clienti ....................................................................................................................................... 45
+Debiti commerciali .................................................................................................................................. 45
+Menu - Manodopera ............................................................................................................................... 45
+Gestione Extra-Caratteristica ................................................................................ 48
+Menu – Oneri e proventi ........................................................................................................................ 48
+Menu - Gestione fiscale .......................................................................................................................... 49
+Menu - Bilanciamento Fonti – Impieghi ................................................................................................. 49
+Risultati Finali ....................................................................................................... 54
+Servizi Integrati ..................................................................................................... 55
+2
+[PAGE 4]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+PARTE I - UNA PANORAMICA SUL BPOL
+In questo paragrafo sono descritte le funzioni di base dell’applicativo BPOL.
+L’immagine che segue riporta la schermata Home:
+Quando si accede ad una pratica BPOL viene visualizzata la scheda HOME che comprende i due pulsanti di
+configurazione della pratica in alto a sinistra (Profilo e Info progetto) e i pulsanti di accesso alle diverse aree
+di inserimento dei dati quantitativi.
+Attraverso il menu orizzontale, posizionato in alto, è possibile accedere alle altre schede dell’applicativo e
+alle funzioni di aiuto (Strumenti, Assistenza, Guida rapida).
+In dettaglio, il menu orizzontale è così composto:
+- Home, è la scheda principale del software dedicata all’inserimento dei dati di tipo numerico
+necessari ai fini dell’elaborazione degli schemi di bilancio e del business plan;
+- Relazione, in questa scheda va inserita la relazione descrittiva che accompagna il business plan. La
+relazione consente di fornire una descrizione completa dei dati quantitativi e, in particolare, di
+descrivere l’impresa, l’iniziativa proposta, gli obiettivi che si intende raggiungere e le azioni operative
+da mettere in atto;
+- Credito (non sempre attiva), riporta l’insieme delle funzioni dedicate all’utilizzo dei servizi Ismea per
+l’accesso al credito (Calcolo del Rating Ismea, ecc);
+3
+[PAGE 5]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+- Risultati, in questa scheda vengono visualizzati i risultati elaborati dall’applicativo distinti in prospetti
+economici e finanziari (bilancio di esercizio, cash flow e indici di bilancio) e in indicatori di
+Rendimento globale secondo lo schema specifico previsto nel bando PSR al quale si intende
+partecipare. Inoltre, in questa scheda sarà possibile generare il documento di business plan in
+formato di file PDF (in versione bozza o definitivo);
+- Strumenti, contiene una serie di comandi rapidi (cancella, copia) e le funzioni di Annulla e Conferma
+pratica;
+- Funzioni di aiuto (Assistenza e Guida rapida) da cui è possibile, rispettivamente, accedere all’area
+contenente il materiale di supporto e visualizzare il testo della guida rapida.
+Scheda HOME
+In questa scheda sono organizzate le maschere per l’inserimento dei dati quantitativi necessari per
+l’elaborazione del business plan.
+Prima di poter procedere con la compilazione delle maschere è necessario compilare le sezioni Profilo e Info
+Progetto.
+Una volta completate tali maschere, si attiveranno i pulsanti presenti nella Home e secondo la
+configurazione assegnata alla simulazione. Inoltre, all’interno dei due riquadri in verde verranno visualizzati
+le informazioni di sintesi sull’azienda e sulla simulazione che si sta costruendo.
+I pulsanti di inserimento dati sono raggruppati in quattro diverse aree, ciascuna corrispondente ad una
+diversa area della gestione aziendale:
+A. Consistenza aziendali
+Situazione di partenza dell’azienda relativamente al patrimonio immobilizzato e alla posizione
+finanziaria in corso.
+Le informazioni da inserire sono del seguente tipo:
+- Superfici catastali condotte in azienda;
+- Beni strumentali pluriennali in uso in azienda e in proprietà;
+- Debiti di finanziamento;
+- Bilanci degli esercizi consuntivi (per le sole aziende che dispongono del bilancio).
+B. Progetto previsto
+Dettaglio dell’investimento previsto, della sua copertura finanziaria e degli obiettivi di performance
+attesi rispetto agli indicatori previsti nel bando PSR;
+Le informazioni da inserire sono del seguente tipo:
+- Spese di investimento previste;
+- Tipo e importo delle agevolazioni da attivare nel bando PSR;
+- Piano di copertura del fabbisogno finanziario sull’investimento;
+- Scheda di performance specifica prevista nel bando PSR da attivare.
+C. Gestione caratteristica
+Dettaglio di tutte le operazioni relative alla gestione corrente e tipica dell’impresa (produzione, ciclo
+vendite-crediti, ciclo acquisti-debiti ecc.).
+Le informazioni da inserire sono del seguente tipo:
+- Ricavi e costi diretti;
+4
+[PAGE 6]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+- Spese generali
+- Debiti e crediti commerciali
+- Costi della manodopera
+D. Gestione extra-caratteristica
+Dettaglio di tutte le altre operazioni relative alle gestioni accessorie (gestione fiscale, gestione utili,
+gestione capitale sociale) oppure alla gestione straordinaria (cessione di beni strumentali, altri
+proventi ed oneri non tipici).
+Per la compilazione delle maschere non è previsto un percorso obbligatorio, tuttavia si consiglia di
+procedere nell’ordine indicato in figura:
+Solo per le maschere incluse nel riquadro della Gestione caratteristica è necessario rispettare un
+ordine preciso: procedere innanzitutto all’inserimento dei ricavi e, successivamente, all’inserimento
+dei costi diretti e della manodopera.
+Come compilare Profilo e Info Progetto
+Le sezioni Profilo e Info Progetto accolgono le informazioni relative all’azienda e al tipo di simulazione che si
+intende costruire.
+In prima fase è possibile compilare solo i campi obbligatori evidenziati con l’asterisco (*). Invece, ai fini
+della conferma del BPOL è obbligatorio compilare tutti i campi, è possibile valorizzarli con “nd” se non si
+dispone dell’informazione richiesta.
+Alcuni delle informazioni fornite all’interno di queste due sezioni impattano sul funzionamento della
+pratica ed è quindi importante verificare la correttezza dei dati inseriti prima di procede con la
+compilazione delle maschere successive.
+I parametri di configurazione presenti nella maschera Profilo sono:
+5
+[PAGE 7]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+I parametri di configurazione presenti nella maschera Info Progetto sono:
+MODIFICA DEI PARAMETRI DI CONFIGURAZIONE
+Qualora si decida di modificare uno o più parametri di configurazione si rende, in alcuni casi, necessario
+procedere alla cancellazione manuale dei dati salvati nelle maschere delle sezioni Ricavi, Costi materie
+prime e Manodopera. In questi casi, il sistema avvisa con dei messaggi che è necessario procedere alla
+cancellazione prima di procedere al salvataggio della nuova configurazione.
+Scheda RELAZIONE
+In questa scheda andrà caricato il file PDF relativo alla Relazione descrittiva. La relazione deve seguire il
+format specifico previsto per il bando PSR che si intende attivare, scaricabile dall’area Assistenza.
+In generale, la relazione descrittiva contiene i seguenti elementi:
+- Presentazione dell’imprenditore e la storia dell’impresa;
+- Descrizione della situazione di partenza dell’azienda;
+- Descrizione del progetto che si intende intraprendere e degli obiettivi che si intendono raggiungere;
+- analisi del mercato nel quale opera o intende operare l’azienda;
+- descrizione del piano di azione (produzione, marketing) che si intende attivare per il raggiungimento
+degli obiettivi.
+- Risultati attesi e obiettivi di performance globale previsti dal bando PSR.
+6
+[PAGE 8]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+Scheda RISULTATI.
+I risultati elaborati dall’applicativo sono di due tipi:
+- i quadri di sintesi dei risultati (economici, patrimoniali, finanziari e di rendimento globale);
+- la stampa in formato PDF del business plan.
+I quadri di sintesi comprendono il Conto economico, lo Stato patrimoniale, il Cash Flow, gli indici di bilancio
+e il Rendimento globale. Attraverso questi schemi è possibile valutare i risultati di performance che
+l’impresa è in grado di raggiungere rispetto alla situazione iniziale o storica dell’impresa.
+Per un’analisi dettagliata dei quadri di risultato si rimanda alla seconda parte del presente manuale.
+Il menu di selezione dei prospetti appare nel seguente modo:
+La Stampa del business plan in formato di file PDF può essere generata attraverso l’apposita sezione. È
+possibile selezionare uno o più report oppure scegliere di generare l’intero documento di business plan.
+Cliccando sul pulsante di generazione verrà avviata la creazione del file al termina della quale verrà
+rilasciato il file PDF da scaricare.
+Il documento PDF riporterà la scritta Bozza finché la pratica non risulta confermata (vedi paragrafo
+successivo).
+La consultazione dei risultati può avvenire anche in corso di compilazione del business plan al fine
+di verificare l’impatto dei dati inseriti nelle maschere.
+La significatività dei valori riportati nei prospetti dipenderà dallo stato di compilazione della pratica.
+Alcune grandezze contabili (es. Cassa, Banca, Riserve, Capitale proprio) non possono considerarsi
+significative finché non viene eseguita la procedura di bilanciamento dello stato patrimoniale (vedi
+maschera Bilanciamento F-I) che ha lo scopo di eseguire il ricalcolo di alcune voci del bilancio sulla
+base di precisi criteri contabili.
+Strumenti e funzione di Conferma BPOL
+In questa scheda sono le funzioni rapide e gli strumenti di gestione della pratica.
+Le funzioni rapide sono le seguenti:
+Copia da anno Per copiare i dati di una o più maschere a partire da un anno definito
+7
+[PAGE 9]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+Copia tutti i dati Per copiare i dati di tutte le maschere a partire da un anno definito
+Cancella da anno Per cancellare i dati di una o più maschere in un intervallo di anni definito
+Cancella tutti i dati Per cancellare tutti i dati inseriti nelle maschere.
+Gli strumenti di gestione della pratica sono i seguenti:
+Esegue un controllo sulla completezza di alcune maschere (Profilo, Info
+Controlla pratica
+progetto, Piano di copertura, Bilanciamento Fonti Impieghi, Relazione)
+Per eliminare definitivamente la pratica. Una volta eliminata, non è più
+Annulla pratica
+possibile recuperare o visualizzare i dati.
+Attraverso questa funzione viene eseguita la conferma definitiva del business
+Conferma Business Plan
+plan.
+Controlla business plan
+Ai fini del completamento del piano è presente una funzione di controllo che esegue la verifica sullo stato di
+compilazione delle diverse sezioni e sulla correttezza di alcune grandezze contabili (es. piano di
+finanziamento, bilanciamento dello stato patrimoniale).
+In merito ai requisiti minimi di contenuto di un business plan, si fa presente che non tutte le sezioni di
+compilazione sono obbligatorie, ad esempio possono non presentarsi fatti attinenti alla gestione
+straordinaria oppure non rilevarsi operazioni di accesso al credito di medio e lungo periodo.
+Annulla pratica
+E’ possibile eliminare definitivamente un business plan eseguendo la funzione di Annulla pratica. Una volta
+eliminato, un business plan non può essere in alcun modo recuperato.
+Conferma business plan
+Affinché il business plan possa ritenersi valido ai fini del bando PSR è necessario eseguire la funzione
+di conferma secondo la procedura descritta all’interno della pagina dell’applicativo riportata nella figura
+seguente:
+Dopo aver lanciato la funzione di conferma, il sistema esegue in automatico la generazione del PDF. E’
+necessario pertanto attendere che il sistema completi il processo di generazione del PDF. Un messaggio
+all’interno della pagina avvisa dell’avvenuta conferma e sarà possibile scaricare il PDF finale cliccando
+sull’icona visualizzata nella pagina (figura seguente).
+8
+[PAGE 10]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+Il business plan confermato viene identificato da un codice univoco (CBP), che ne impedisce la modifica
+o la cancellazione dei dati inseriti.
+Il codice CBP viene visualizzato, oltre che nella pagina HOME, su tutte le pagine del PDF di stampa.
+Il PDF completo di codice CBP costituisce il documento di business plan valido ai fini della domanda di
+aiuto PSR.
+Da un business plan confermato può essere generata una copia attraverso la funzione di “duplicazione”.
+Tale funzione non è disponibile all’interno dell’applicativo BPOL ma all’interno dell’applicativo che
+gestisce l’accesso e la creazione delle simulazioni di business plan.
+Assistenza e Guida rapida
+Per guidare nella compilazione del BPOL sono disponibili due strumenti di aiuto.
+Cliccando su Assistenza si accede al sito dedicato all’assistenza in cui è possibile scaricare i materiali di
+supporto. Il contenuto è strutturato in sezioni:
+- Manuale d’uso
+- Download documenti (Format relazione, file xls di aiuto, Manuali d’uso)
+- Contatti
+- Domande frequenti
+Cliccando su Guida rapida si apre una finestra di aiuto che fornisce delle informazioni minime sulla
+maschera che si sta visualizzando.
+9
+[PAGE 11]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+PARTE II - GUIDA ANALITICA ALLE MASCHERE
+C A
+ONSISTENZE ZIENDALI
+In questa sezione vanno inseriti i dati relativi alla situazione patrimoniale e finanziaria dell’impresa in essere
+alla data di chiusura dell’esercizio indicato come ultimo consuntivo (in caso di business plan per sviluppo di
+aziende esistenti).
+Inoltre, limitatamente a “Dati catastali” e “Debiti finanziari” andranno indicate anche i dati riferiti agli
+esercizi previsionali.
+La modalità di inserimento dati cambia in base al regime di contabilità scelto all’interno della maschera
+Profilo. In caso di aziende in contabilità ordinaria (si intende aziende che dispongono di bilancio), in tael
+sezione si abiliteranno i pulsanti per l’inserimento dei dati di Conto Economico e Stato Patrimoniale relativi
+agli ultimi due esercizi consuntivi.
+Dati catastali
+In questa maschera va ricostruita la superficie agricola condotta dall’azienda al fine di determinare i totali –
+espressi in m2 - di SAT, SAU e Tare, negli anni consuntivi e in quelli previsionali.
+La maschera prevede il caricamento delle informazioni per singola particella catastale. Tale modalità di
+inserimento è richiesta ai fini dei bandi PSR.
+Al fine di agevolare l’inserimento delle particella, è presente la funzione di importazione dei dati dal
+Fascicolo aziendale SIAN, attivabile mediante il pulsante “Importazione” riportato in alto nella maschera. Le
+particelle importate dal fascicolo saranno evidenziate dal “si” in corrispondenza del campo Webservice.
+L’importazione avviene rispetto all’ultima scheda di validazione del fascicolo SIAN. Non è possibile
+importare il dato delle validazioni precedenti. Pertanto, nel caso in cui i dati degli anni consuntivi o
+previsionali non corrispondano all’ultima validazione SIAN è necessario aggiornare il dato rispetto a
+quello reale operando attraverso i pulsanti “Inserisci” e “Cancella”. Non è possibile modificare una
+riga importata dal fascicolo.
+È possibile eseguire la funzione di importazione da Fascicolo solo se non sono presenti righe nell’anno
+selezionato. Nel caso si voglia eseguire più volte l’importazione è necessario cancellare le righe cliccando
+sul pulsate “elimina tutti i dati”.
+Il valore totale della SAU (superficie agricola utilizzabile) inserito in “Dati catastali” rappresenterà il valore
+massimo di superficie sulla quale è possibile definire il piano di coltivazione all’interno della maschera
+Ricavi-produzioni vegetali.
+Nel caso in cui venga definito un piano di coltivazione su un valore di SAU superiore a quella indicata in Dati
+catastali, tale eccesso verrà evidenziato come anomalia.
+Utilizzo SAU
+(solo per le misure sotto-soglia)
+La maschera si attiva solo per i BPOL configurati come Tipologia BPOL = sintetico (maschera Info Progetto).
+La configurazione è automatica rispetto misura PSR, selezionata nella maschera Profilo, e non è
+modificabile da parte dell’utente.
+10
+[PAGE 12]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+In genere tale configurazione si attiva con le misure PSR identificate come “sottosoglia” o “sintetico”
+All’interno della maschera è necessario definire il piano di coltivazione per le singole annualità, rispetto ai
+quali si andranno a quantificare i ricavi e costi nelle maschere successive.
+L’inserimento dei dati avviene selezionando nei due menu a tendina la categoria e la coltura desiderata.
+All’interno della maschera sono richiesti i seguenti dati:
+SAU Superficie impiegata per la coltura principale
+Sau secondaria Superficie impiegata nello stesso anno per le colture avvicendate
+Percentuale reimpiego o La quota di prodotto vegetale ottenuto dalla coltivazione e destinato al reimpiego in
+trasformato azienda (es. reimpiego in stalla o nell’agriturismo) oppure destinato alla
+trasformazione in azienda con successiva vendita.
+Il valore di SAU principale viene colorato di rosso se il valore totale di SAU risulta superiore al totale
+SAU inserito nella maschera Dati catastali.
+Conto Economico consuntivo e Stato Patrimoniale consuntivo
+Le maschere sono attive solo per i business plan configurati come:
+- Regime di contabilità = ordinaria - azienda con bilancio (maschera Profilo)
+- Tipologia = Sviluppo d’impresa (maschera Info Progetto)
+In questi casi, i dati a consuntivo degli ultimi due esercizi conclusi andranno inseriti nel BPOL partendo dal
+dato dei bilanci redatti dall’azienda.
+Per l’inserimento dei dati è necessario disporre del bilancio aziendale redatto secondo lo schema
+civilistico. Tali dati andranno opportunamente riclassificati al fine di ricondurre gli stessi allo
+schema di Conto economico e Stato patrimoniale del BPOL. La riclassificazione può essere operata
+utilizzando il foglio elettronico scaricabile dall’AREA ASSISTENZA.
+Per i BPOL configurati come “Regime di contabilità = semplificata (azienda senza bilancio)” le due
+maschere risulteranno disattivate. L’inserimento dei dati a consuntivo per i due conclusi avviene in
+modo analitico attraverso le successive maschere che gestiranno oltre le annualità previsionale
+anche i consuntivi.
+Debiti finanziari
+Rientrano in questa categoria i debiti di finanziamento dell’impresa, non di natura commerciale (debiti
+verso fornitori su acquisti). Si fornisce a tal fine un elenco indicativo delle tipologie di operazioni finanziarie
+classificabili come debiti di finanziamento:
+- Mutuo bancario;
+- Finanziamento soci fruttiferi o infruttiferi;
+- Emissione di obbligazioni;
+- Cambiali agrarie;
+11
+[PAGE 13]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+- Incasso di effetti e ricevute bancarie, anticipi su crediti commerciali, sconto su effetti commerciali
+salvo buon fine, sconto di effetti finanziari (con la clausola salvo buon fine);
+- Utilizzo di apertura di credito in c/c;
+- Titoli di debito.
+I debiti che hanno origine da tali operazioni sono da rilevare a partire dall’anno in cui sorge giuridicamente
+l’obbligazione verso la controparte (erogazione dei fondi per i finanziamenti bancari, momento di
+sottoscrizione per i prestiti obbligazionari, ecc.).
+Per quanto riguarda la valutazione, la regola generale è che i debiti siano valutati al valore nominale di
+sottoscrizione.
+Sono da escludersi in questa categoria i debiti tributari e i debiti verso istituti previdenziali (INPS, INAIL e
+altri). Per questi è prevista un’apposita maschera.
+La maschera è dedicata all’inserimento di;
+- Finanziamenti in essere al primo anno del business plan
+- Nuovi finanziamento negli anni successivi al primo e negli anni previsionali a copertura della
+gestione corrente o a copertura del piano degli investimenti. In questo ultimo caso, è necessario
+selezionare nel menu a tendina una delle voci identificate con “Copertura investimento”; l’importo
+del mutuo verrà ripreso in automatico tra le coperture evidenziate nella maschera Piano di
+copertura.
+Per l’inserimento è necessario fare una distinzione sulla base della scadenza residua (inferiore o superiore
+ai 12 mesi) utilizzando le due maschere: Debiti a medio e lungo termine o Debiti a breve.
+Nella maschera Debiti a medio lungo termine l’inserimento dei dati può avvenire in due diverse modalità:
+- Automatica che genera in automatico il piano di ammortamento del debito inserendo i valori
+nominali;
+- Manuale che richiede l’inserimento manuale, per il periodo di ammortamento, del debito residuo
+al 31/12 di ciascun anno e degli interessi passivi maturati in ciascun anno.
+La modalità automatica si attiva selezionando nel menu a tendina le voci identificate come
+“mutuo”.
+Nella maschera Debiti a medio lungo termine , i dati richiesti sono:
+12
+[PAGE 14]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+Debito Scegliere tra le tipologie proposte
+Le etichette identificate con MUTUO prevedono la
+modalità automatica
+Descrizione Inserire un descrittivo che identifichi il debito
+Data decorrenza Inserire la data (gg/mm/aaaa) in cui è sorto il debito (ad
+es. nel mutuo sarà la data di erogazione).
+Durata in anni Digitare la durata complessiva in anni del debito
+Importo Inserire il valore nominale complessivo del debito
+In modalità
+automatica Tasso Inserire il tasso di interesse pagato sul debito
+Rata Selezionare la tipologia di rata (annuale, semestrale, ecc.)
+Rate di Indicare il numero di rate di preammortamento
+preammortamento
+Debito residuo Inserire l’ammontare del debito residuo al 31/12
+In modalità dell’anno
+manuale Quota interessi Inserire l’ammontare degli interessi passivi maturati
+nell’anno
+Cliccando sul pulsante Vedi dettaglio viene visualizzato il piano di ammortamento del debito
+calcolato in automatico (data scadenza rata, importo rata, quota capitale, quota interessi, debito
+residuo e del debito estinto).
+Nei Debiti a breve termine i dati richiesti sono:
+Debito Scegliere tra le tipologie proposte
+Le etichette identificate con MUTUO prevedono la modalità automatica
+Descrizione Inserire un descrittivo che identifichi il debito
+Debito residuo Inserire l’ammontare del debito residuo al 31/12 dell’anno
+Quota interessi Inserire l’ammontare degli interessi corrisposti nel corso dell’anno
+13
+[PAGE 15]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+Menu - Immobilizzazioni
+Sono da registrarsi tra le immobilizzazioni tutti i beni ad utilità pluriennale, materiali ed immateriali, di
+proprietà dell’impresa (o dell’imprenditore in caso di ditta individuale) che, alla data del primo anno del
+BPOL, risultano stabilmente impiegati in azienda per lo svolgimento dell’attività. Non rientrano tra le
+immobilizzazioni i beni posseduti in leasing o in affitto.
+Non andranno inserite in questa le immobilizzazioni previste nel piano degli investimenti. Per tali
+spese, la valorizzazione delle immobilizzazione avviene in modo automatico
+L’inserimento andrà fatto limitatamente per quelle immobilizzazioni che al primo anno del BPOL sono
+ancora in corso di ammortamento definito in funzione della vita economica assegnata al bene. Tale
+valutazione va fatta sulla base di quanto riportato nel libro dei cespiti oppure, nel caso in cui questo non sia
+disponibile, mediante una ricostruzione diretta dei valori storici del bene (anno di acquisto, valore di
+acquisto/costruzione, vita economica associabile al bene).
+Ai fini dell’iscrizione non rileva se il bene disponibile in azienda a seguito di acquisto sul mercato oppure di
+costruzione interna in economica.
+Immobilizzazioni ante (attiva in caso di azienda con bilancio)
+Il pulsante si abilita solo per i business plan configurati come:
+- Regime di contabilità = ordinaria - azienda con bilancio (maschera Profilo)
+- Tipologia = Sviluppo d’impresa (maschera Info Progetto)
+In queste maschere andranno valorizzate le immobilizzazioni (si veda definizione riportata nel paragrafo
+precedente) che concorrono alla valorizzazione della voce immobilizzazioni nel bilancio dell’ultimo
+esercizio consuntivo. Si consiglia, pertanto, di procede con la compilazione della maschera solo dopo aver
+compilato la maschera SP consuntivo.
+La corretta valorizzazione delle immobilizzazioni ante consente di calcolare il piano di ammortamento
+residuo sugli anni della previsione.
+L’inserimento va fatto sulla base del valore delle immobilizzazioni che risulta nell’ultimo bilancio
+consuntivo: i dati da prendere a riferimento sono il valore (al netto del f.do ammortamento) che risulta
+nello stato patrimoniale e la vita economica residua prevista nel piano di ammortamento del bene cos’
+come riportato nel libro dei cespiti.
+All’interno della maschera è presente un controllo tra il valore netto iscritto nell’ultimo bilancio e il
+valore ricostruito all’interno della maschera delle immobilizzazioni ante. I due valori devono
+coincidere.
+L’inserimento va eseguito non necessariamente per singolo bene ma può essere fatto per gruppo
+di beni che hanno la stessa vita economica residua. In ogni caso, è necessario che venga costruito
+un piano di ammortamento residuo su un importo complessivo pari al valore riportato nell’ultimo
+bilancio per il singolo bene o gruppo di beni. Il valore del bilancio da ricostruire è quello riportato
+nella maschera Stato patrimoniale in corrispondenza delle voci patrimoniali (Impianti e fabbricati
+rurali, Piantagioni, Impianti Macchie ed attrezzature, Terreni). Resta escluso dal calcolo del piano di
+ammortamento il valore che risulta attribuito a stato patrimoniale alla voce Bestiame.
+14
+[PAGE 16]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+La compilazione della maschera prevede le seguenti informazioni:
+Tipologia Selezionare la voce ANTE
+Descrizione Identificare brevemente il bene
+Anno di valutazione Si compila in automatico con l’anno successivo all’ultimo esercizio consuntivo
+Valore residuo da Indicare il valore netto contabile per il bene o gruppo dei beni come iscritto
+ammortizzare nell’ultimo bilancio consuntivo.
+Vita economica residua Selezionare la vita economica residua in anni come da piano di ammortamento
+applicato al bene o al gruppo di beni.
+Immobilizzazioni
+La sezione è sempre attiva, tuttavia la dedicata a due scopi:
+- per le aziende senza bilancio, è richiesto di valorizzare le immobilizzazioni (si veda definizione
+riportata sopra) che costituiscono il patrimonio dell’azienda al primo anno previsionale del business
+plan prima che abbia inizio il nuovo piano degli investimenti.
+- per le aziende con bilancio, è richiesto di inserire eventuali nuovi acquisti realizzati nel periodo che
+va dalla chiusura dell’ultimo bilancio di esercizio alla data di avvio del nuovo piano degli
+investimenti.
+L’inserimento non va eseguito per i beni che hanno già esaurito il loro periodo di ammortamento.
+Per le aziende che non redigono il bilancio, la valorizzazione delle immobilizzazioni deve avvenire sulla base
+di quanto riportato nel libro dei cespiti oppure, nel caso in cui questo non sia disponibile, mediante una
+ricostruzione diretta dei valori storici dei beni presenti in azienda (anno di acquisto, valore di
+acquisto/costruzione, vita economica associabile al bene).
+La compilazione della maschera prevede le seguenti informazioni:
+Tipologia Scegliere una tipologia tra quelle proposte
+Descrizione Identificare brevemente il bene
+Anno di acquisto Indicare l’anno di acquisto oppure, se successivo, l’anno a partire dal quale il
+bene è disponibile all’impresa ed è pronto per l’uso al quale è destinato.
+Costo di acquisto Indicare il costo sostenuto per l’acquisizione del cespite.
+In caso di acquisizione esterna è possibile comprendere gli oneri accessori
+(competenze professionali, trasporto, installazione collaudo)
+In caso di produzione interna dovranno essere inclusi tutti i costi diretti e la
+quota ragionevolmente imputabile dei costi indiretti.
+Coefficiente di Scegliere un coefficiente, tra quelli proposti, sulla base di quanto riportato nel
+ammortamento libro dei cespiti oppure sulla base di una conoscenza diretta sulle condizioni reali
+di utilizzo del bene.
+Il valore degli anni riportato accanto a ciascun coefficiente corrisponde al
+numero di esercizi nei quali viene ammortizzato il bene.
+15
+[PAGE 17]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+Il calcolo automatico del piano di ammortamento prevede una ripartizione del valore a quote costanti, con
+coefficiente di ammortamento ridotto alla metà nel primo anno di ammortamento. Per ciascuna categoria
+di beni sono proposti i diversi coefficienti di ammortamento applicabili. Interruzioni temporanee
+nell’utilizzo di un bene non determinano la sospensione dell’ammortamento che verrà contabilizzato in
+maniera sistematica. L’ammortamento cessa quando il valore netto contabile del bene si è azzerato.
+I terreni non sono oggetto ad alcuna forma di logorio fisico e/o economico, pertanto la loro
+iscrizione tra i beni aziendali non genera un piano di ammortamento con imputazione della quota di
+ammortamento tra i costi di conto economico.
+Rispetto al valore originario sono ammissibili gli incrementi successivi di valore, ossia i lavori di
+manutenzione che accrescono la capacità produttiva, la vita utile o la sicurezza del bene. La
+miglioria comporterà una capitalizzazione dei costi da inserire in una nuova voce di bene, distinta
+dalla immobilizzazione oggetto di miglioria.
+Per le società, i beni acquisiti attraverso un conferimento in natura da parte del titolare
+dell’azienda o dei soci, andranno iscritti al valore che risulta dalla stima effettuata da parte
+dell’esperto in sede di costituzione della società. In mancanza di ciò, il valore da considerare sarà
+quello corrispondente al valore negoziale di mercato alla data di costituzione della ditta individuale
+o della società.
+16
+[PAGE 18]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+P P
+ROGETTO REVISTO
+In questa sezione vanno quantificate le operazioni che attengono alla realizzazione del piano degli
+investimenti proposto: spese di investimento, agevolazioni PSR, piano di copertura finanziaria e obiettivi di
+performance attesi.
+Menu - piano degli investimenti
+Cliccando sul tasto “Piano investimenti” si accede ad un sotto menu costituito da quattro maschere di
+caricamento dati (due maschere nel caso di configurazione “agroindustria”). Di queste, le prime (
+“Produzione agricola”, “Trasformazione e commercializzazione” e “Diversificazione”) sono dedicate alle
+spese per le quali si prevede un aiuto sotto forma di contributo in conto capitale o contributo in conto
+interessi, l’ultima (Investimenti non agevolabili) è dedicata all’inserimento degli investimenti per i quali non
+si prevede alcuna forma di agevolazione.
+Produzione agricola, trasformaz. e commerc., diversificazione
+Le tre maschere presentano la medesima logica di compilazione.
+In queste maschere vanno inserite le singole voci di spesa che fanno parte del piano di investimento.
+L’inserimento delle voci deve avvenire nell’anno in cui è effettivamente sostenuta la spesa, ovvero si avrà il
+relativo titolo di spesa, selezionando l’anno nel menu a tendina posto in alto a sinistra.
+Gli anni selezionabili nel menu a tendina corrispondono a quelli del periodo di durata
+dell’investimento impostata dall’utente nella maschera Info progetto.
+Ai fini dell’inserimento della singola spesa sono richieste le seguenti informazioni:
+Tipo agevolazione Selezionare la tipologia di agevolazione.
+Descrizione Inserire un descrittivo della voce di spesa
+Dettaglio Inserire un dettaglio della spesa (es. i riferimento del preventivo
+o computo metrico)
+Categoria Selezionare la categoria patrimoniale di appartenenza.
+La scelta della categoria è importante ai fini del piano di
+ammortamento che si genera in automatico sulla spesa indicata.
+Unità di misura Selezionare l’unità di misura per esprimere il valore quantità
+(campo successivo)
+Quantità Indicare la quantità
+Prezzo unitario Inserire il costo unitario.
+È possibile inserire il costo complessivo della spesa (al netto
+dell’Iva), indicando una quantità pari a 1.
+Percentuale IVA Selezionare l’aliquota IVA
+Coefficiente di Selezionare il coefficiente di ammortamento.
+ammortamento Per un approfondimento dei criteri di calcolo degli
+ammortamenti si veda il paragrafo sulle immobilizzazioni.
+Pagato al 31/12 Inserire l’ammontare di totale lordo in fattura che si prevede di
+pagare al fornitore del bene/opera entro l’anno in cui viene
+sostenuta la spesa.
+Agevolazione conto Indicare la percentuale di agevolazione in conto capitale che si
+17
+[PAGE 19]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+capitale % intende richiedere per la specifica voce di spesa.
+Nel caso l’agevolazione consista in un contributo in conto
+interessi, compilare questa voce con 0 (zero).
+Per le spese indicate nel piano degli investimenti viene generata in automatico un piano di ammortamento
+all’interno della corrispondente maschera delle immobilizzazioni.
+Per le spese inserite sotto la categoria Bestiame non è previsto il calcolo del piano di
+ammortamento in quanto l’attribuzione a conto economico della quota annuale di competenza
+avviene sulla base dei dati che verranno inseriti nella maschera “Ricavi animali allevamenti”. A tal
+fine, è necessario verificare che l’ammontare di spesa di Bestiame inserito nel Piano degli
+investimenti coincida con l’importo degli acquisti di capi inserito per lo stesso anno nella maschera
+Ricavi animali allevamenti.
+Investimenti non agevolabili
+In questa maschera vanno inserite le voci di spesa di investimento per i quali non si richiede alcun tipo di
+agevolazione.
+Sulle modalità di inserimento vale quanto detto nel paragrafo precedente, con l’unica eccezione del campo
+“contributi in conto capitale” non presente in questa maschera.
+Agevolazione
+Nella pagina vengono riepilogati l’ammontare del contributo in conto capitale sugli investimenti e
+l’ammontare dei mutui agevolati, sulla base dei dati inseriti nelle maschere precedenti.
+L’inserimento del mutuo agevolato avviene registrando nella maschera Debiti finanziari>12mesi un mutuo
+alla voce “Mutuo agevolato (copertura investimento)”.
+Oltre alla lettura delle agevolazioni, all’interno della maschera agevolazioni è possibile indicare
+l’ammontare dell’agevolazione premio prevista dalle misure di insediamento giovani
+agricoltori/imprenditori, digitando l’importo del premio nell’apposito campo.
+Il premio andrà indicato esclusivamente nei casi di attivazione di una misura (mis. 6.1) o pacchetto di
+misure PSR che prevede l’accesso ad un premio di insediamento.
+Nel caso in cui il premio sia destinato a finanziare spese di investimento, queste andranno inserite
+nelle maschere del piano degli investimenti selezionando la misura 6.1 e associando una
+percentuale di contributo paro al 0%.
+La ripartizione del premio in quota acconto e quota saldo avviene in automatico sulla base di
+quanto previsto dalla specifica misura PSR regionale.
+Piano di copertura
+La maschera ha l’obiettivo di individuare le fonti di finanziamento necessarie alla piena copertura del
+fabbisogno finanziario generato dall’investimento.
+A fronte del totale fabbisogni è possibile indicare le seguenti coperture:
+Versamento di Ammontare di nuovo capitale dell’imprenditore o dei soci, (in caso di società) destinato a
+capitale finanziarie l’azienda in modo duraturo.
+18
+[PAGE 20]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+L’importo indicato, verrà classificato a Stato patrimoniale come aumento della voce Capitale
+proprio (si rinvia al paragrafo dedicato al bilanciamento).
+Contributo in conto Totale contributo in conto capitale sulle spese di investimento (valore calcolato in
+capitale automatico)
+Mutuo Totale dei nuovi mutui, a tasso ordinario o agevolato, destinato a finanziarie il nuovo
+ordinario/agevolato investimento.
+Il mutuo va inserito nella maschera Debiti finanziari>12mesi selezionando una delle voci
+evidenziate con la scritta “copertura investimento”.
+Altra copertura Fonti di copertura diverse dalle precedenti e rientranti in una delle seguenti tipologie:
+- autofinanziamento con liquidità presente in è necessario che lo stato patrimoniale
+azienda; dell’anno precedente evidenzi un saldo di
+Cassa/banca di importo sufficiente.
+- prestito da parte dei soci; È necessario indicare il finanziamento soci in
+Debiti finanziari>12mesi
+- operazioni di finanziamento a breve È necessario indicare il finanziamento a breve
+termine in Debiti finanziari<12mesi
+Descrizione altro Descrivere le fonti riportate nel campo
+precedente.
+L’ultima riga della maschera riporta il controllo relativo all’avanzo/disavanzo tra coperture e
+fabbisogno per i singoli anni. Il controllo opera sulle singole annualità, conteggiando oltre alle
+coperture indicate per l’anno anche l’eventuale avanzo/disavanzo dell’anno precedente.
+È importante che in tutti gli anni sia verificata la condizione di piena copertura del fabbisogno e
+quindi che la riga Avanzo/disavanzo evidenzi in tutti gli anni valori pari a zero o positivi. Valori
+negativi su uno o più anni indicano l’insufficiente copertura del fabbisogno annuale.
+Performance
+La maschera Performance riporta i parametri utilizzati per la valutazione del piano aziendale in termini di
+performance globale/condizioni di ammissibilità previsti nel bando di sottomisura PSR specifico. La
+maschera potrebbe risultare disattivata per alcune misure PSR.
+I parametri possono riguardare, ad esempio, grandezze di tipo ambientale, occupazionale, dimensione
+standard ecc. A seconda della misura, può richiedere la selezione divoci (autodichiarazione degli obiettivi)
+o la compilazione di campi valore.
+Per la verifica dei risultati finali di performance globale, quantificati sulla base dei dati forniti nella
+Performance e nelle altre maschere Bpol è necessario andare alla pagina Rendimento globale consultabile
+nella scheda Risultati.
+19
+[PAGE 21]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+G C
+ESTIONE ARATTERISTICA
+Questa sezione accoglie le operazioni correnti dell’attività tipica dell’impresa:
+Nell’impresa agricola le attività tipiche sono:
+- produzioni vegetali;
+- produzioni zootecniche;
+- produzioni forestali;
+- trasformazione di prodotti vegetali o dell’allevamento;
+- attività connesse a quelle agricole.
+Nell’ambito di tali attività, nelle maschere della Gestione caratteristica andranno rilevate le operazioni
+legate al ciclo Acquisti-Debiti, al ciclo Produzione-Vendite-Crediti alla gestione del magazzino e all’impiego
+di manodopera.
+La compilazione delle maschere dovrà avvenire nel seguente ordine:
+Ricavi -> Costi per materie prime e altri costi diretti -> Manodopera
+Ciò in quanto solo dopo aver indicato le produzioni che costituiscono i Ricavi è possibile dichiarare i relativi
+costi diretti e della manodopera.
+Nella figura seguente viene illustrato un esempio di funzionamento delle maschere incluse nelle Gestione
+caratteristica. Per l’inserimento del ricavo o del costo sarà necessario selezionare le voci presenti nei menu
+a tendina in alto (a seconda del modello BPOL analitico/sintetico configurato, si riferiscono al settore o al
+prodotto).
+Dopo aver compilato i menu a tendina ed aver cliccato su apparirà la maschera da
+compilare. La maschera riporta tutte le annualità consuntive e/o previsionali, come definite all’interno della
+maschera Info Progetto.
+20
+[PAGE 22]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+Nota 1 - Salvataggio dati
+Le maschere andranno compilate per le sole annualità per le quali si intende dichiarare il ricavo o il
+costo, lasciando vuote le altre annualità.
+Affinché i dati della singola annualità vengano salvati correttamente è necessario compilare tutte le
+celle, indicando un valore zero (“0”) all’interno delle celle per le quali non si vuole dichiarare un
+valore. Ad esempio, andrà indicato 0 alla voce “Rimanenze al 31/12” se non si vuole dichiarare un
+magazzino finale.
+Dopo aver compilato gli anni di interesse è necessario cliccare sul pulsante .
+Al termine del salvataggio, viene visualizzato il simbolo in corrispondenza delle colonne per le
+quali il salvataggio è andato a buon fine. In caso contrario, viene visualizzato il simbolo .
+La parte inferiore della pagina visualizzerà l’elenco dei prodotti/attività inseriti, visualizzando per ciascuno
+di essi la descrizione e il valore di ricavo o costo salvato. In corrispondenza delle righe è presente il
+pulsante per richiamare i dati inseriti e il pulsante per eliminare definitivamente la riga.
+21
+[PAGE 23]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+Menu - Ricavi
+Dal pulsante Ricavi si accede all’elenco completo delle maschere dedicate al caricamento dei ricavi ottenuti
+dalle produzioni/attività aziendali. Il numero e il tipo dei pulsanti cambia a seconda dei parametri di
+configurazione assegnati in automatico al business plan sulla base della Misura PSR scelta nella maschera
+Profilo.
+Per le Misure PSR configurate nel seguente modo
+- “Tipologia azienda: Agricoltura e attività connesse” e “Modello: analitico”
+il menu ricavi prevede le seguenti maschere:
+Per le Misure PSR configurate in uno dei seguenti modi:
+- “Tipologia azienda: Agricoltura e attività connesse” e “Modello: sintetico”
+- “Tipologia di azienda: Agroindustria e altri settorI”
+la menu ricavi prevede soltanto due maschere:
+Si analizzano di seguito le singole maschere.
+Ricavi vegetali - produzioni
+Vanno inserite le coltivazioni vegetali condotte in azienda. L’inserimento andrà effettuato in riferimento
+alla singola coltivazione si intende registrare una o più delle seguenti operazioni di gestione:
+- un magazzino di prodotti finiti iniziale e/o finale;
+- una produzione ottenuta nell’anno dalla coltivazione della superficie agricola;
+- la vendita/reimpiego/trasformazione del prodotto disponibile.
+L’inserimento va fatto limitatamente all’anno o agli anni in cui si verifica l’operazione.
+Nota 2 - Ricavi delle vendite
+Per ricavi dalle vendite è da intendersi il valore complessivo del prodotto ceduto nel corso
+dell’anno (dal 1 gennaio al 31 dicembre), a prescindere dell’incasso.
+22
+[PAGE 24]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+La quantità di prodotto vendibile per ciascun anno è data dalla somma della quantità di prodotto
+ottenuto nell’anno come risultato del processo produttivo (coltivazione e raccolta, allevamento,
+trasformazione) e della quantità di prodotto presente in magazzino all’inizio dell’anno che a sua
+volta coincide con il magazzino finale dell’anno precedente.
+Nel caso in cui non si configuri nell’anno una cessione di prodotto, bisognerà indicare rispetto al
+prodotto comunque disponibile un valore zero nella vendita e procedere alla valorizzazione dei
+quantitativi relativi alle altre possibili destinazioni (reimpiego, trasformazione o magazzino finale).
+La maschera di inserimento dati riporta i campi relativi a tutte le operazioni potenzialmente verificabili nella
+gestione aziendale (magazzino iniziale e finale, produzione, vendita o altri utilizzi). Si richiede di compilare
+solo gli anni di interesse, lasciando vuoti gli altri anni. Per un approfondimento sulle regole per il salvataggio
+della maschera si veda Nota 1 – Salvataggio dati
+I campi presenti nella maschera sono i seguenti:
+Definire se si tratta di una coltura principale o di una coltura in
+Rotazione secondo raccolto ossia che segue un’altra coltura sulla stessa
+superficie nell’ambito dello stesso anno.
+Indicare la superficie utilizzata per la coltivazione, al netto delle tare.
+I campi si attiveranno alternativamente sulla base della scelta fatta
+nel campo rotazione.
+SAU (HA)
+Controllo sulla SAU disponibile:
+o
+Nella griglia di riepilogo, visualizzata in fondo alla pagina, viene
+SAU Ripetuta (HA)
+totalizzata la complessiva SAU in produzione per le coltivazioni
+inserite e la SAU residua calcolata sulla base della superficie
+complessiva disponibile che risulta dalla maschera “Dati catastali”.
+Indicare la resa ad ettaro, da esprimere nell’unità di misura
+Produzione unitaria visualizzata in blu accanto alla cella.
+In corrispondenza della cella viene visualizzato il valore di banca dati.
+Inserire le rimanenze, in quantità, di prodotto presente in magazzino
+Rimanenze iniziali
+al 01/01 di ciascun anno, rinveniente dall’anno precedente.
+(q.tà)
+La cella risulterà compilabile solo al primo anno della time line
+Indicare la quantità di prodotto venduto entro
+l’anno.
+Prodotto venduto
+Per la definizione di vendita si rimanda alla
+Nota 2 – Ricavi delle vendite
+I tre diversi Indicare la quantità di prodotto reimpiegata in
+Prodotto azienda nell’allevamento o nell’agriturismo
+reimpiegato (es. fieno, o granella per l’alimentazione del
+bestiame)
+Prodotto da Indicare la quantità di prodotto trasformato in
+trasformare azienda, entro l’anno.
+Indicare il prezzo unitario di vendita, da esprimere nella stessa unità
+Prezzo unitario di misura della quantità prodotta.
+In corrispondenza della cella viene visualizzato il valore di banca dati.
+Indicare il valore dei crediti che maturano alla fine dell’anno per
+Crediti al 31/12 vendite non ancora incassate.
+€ Per gli anni previsionali si suggerisce di stimare i crediti sulla base dei
+tempi medi di incasso praticati ai clienti.
+Costituiscono rimanenze finali la quantità di prodotto disponibile alla
+fine dell’anno in quanto non ancora destinato nei diversi possibili
+Rimanenze finali
+utilizzi (vendita, reimpiego, trasformazione). Il sistema restituisce in
+(q.tà)
+automatico il valore di quantità calcolato dalle quantità indicate nei
+campi precedenti (Rim. Iniziale + produzione totale – venduta –
+23
+[PAGE 25]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+reimpiegata – trasformata).
+Indicare il valore da attribuire alle rimanenze finali. Il sistema
+compila in automatico il campo valorizzando le rimanenze al prezzo
+Rimanenze al 31/12
+di vendita indicato nel campo precedente. Il valore così attribuito
+(euro)
+può essere modificato riportando un diverso valore, stimato ad
+esempio sui costi di produzione.
+Nota 3 - Dati di riferimento sulle produzioni vegetali
+Limitatamente alle produzioni vegetali viene eseguito un controllo dei dati dichiarati rispetto a
+valori di riferimento su base provinciale.
+I valori di riferimento sono relative alle seguenti grandezze:
+- resa di prodotto ad ettaro;
+- prezzo unitario per prodotto alla rinfusa franco azienda;
+- giornate lavorative ad ettar per le lavorazioni in campo; operazioni di coltivazione del
+prodotto;
+- incidenza dei mezzi tecnici (sementi/piantine, concimi, prodotti fitosanitari), calcolati come %
+del costo sul valore della produzione realizzata.
+Il confronto resituisce una evidenza di anomalia se il valore dichiarato va oltre l’intervallo del
+±40% rispetto al dato di riferimento. I valori anomali sono evidenziati con la cella colorata di
+giallo (nel casdo delle rese e dei prezzi) oppure sono riepilogati nella stampa delle anomalie (nel
+caso delle giornate lavoro e dell’incidenza dei costi).
+E’ possibile salvare il valore anomalo purché venga fornita una giustificazione nel paragrafo
+dedicato presente nella relazione descrittiva.
+Esempio di anomalia:
+Ricavi vegetali – Sottoprodotti
+Vanno inseriti i sottoprodotti ottenuti dalle coltivazioni vegetali indicate nella maschera precedente.
+L’inserimento andrà effettuato se per tali sottoprodotti si intende registrare una o più delle seguenti
+operazioni di gestione:
+- un magazzino iniziale e/o finale di sottoprodotti;
+- una produzione ottenuta nell’anno dalla coltivazione della superficie agricola;
+- la vendita/reimpiego/trasformazione del sottoprodotto disponibile.
+Per l’inserimento dei dati è necessario selezionare la coltivazione nel primo menu a tendina e indicare nella
+casella di testo il sottoprodotto. Il primo menu a tendina riporta solo le coltivazioni indicate nella maschera
+Ricavi produzioni vegetali.
+La maschera di inserimento dati riporta i campi relativi a tutte le operazioni potenzialmente verificabili nella
+gestione aziendale (magazzino iniziale e finale, produzione, vendita o altri utilizzi). Si richiede di compilare
+solo gli anni di interesse, lasciando vuoti gli altri anni. Per un approfondimento sulle regole per il salvataggio
+della maschera si veda Nota 1 – Salvataggio dati
+24
+[PAGE 26]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+I campi presenti nella maschera sono i seguenti:
+SAU Viene in automatico indicata la superficie utilizzata nell’anno per la
+(HA) coltivazione selezionata.
+Produzione unitaria Indicare la resa ad ettaro, da esprimere nell’unità di misura
+visualizzata in blu accanto alla cella.
+Rimanenze iniziali Inserire la quantità di rimanenze di sottoprodotto presenti in
+(q.tà) magazzino al 01/01 di ciascun anno, rinveniente dall’anno
+precedente.
+La cella risulterà compilabile solo al primo anno della timeline
+I tre diversi utilizzi della Venduto Indicare la quantità venduta entro l’anno.
+quantità disponibile Per la definizione di vendita si rimanda alla
+(rimanenze iniziali + Nota 2 – Ricavi delle vendite
+produzione totale) Reimpiegato Indicare la quantità reimpiegata in azienda,
+entro l’anno, nell’allevamento o
+nell’agriturismo (es. fieno, o granella per
+l’alimentazione del bestiame)
+Trasformato Indicare la quantità trasformata in azienda,
+entro l’anno.
+Prezzo unitario Indicare il prezzo unitario di vendita, da esprimere nella stessa unità
+di misura della quantità prodotta.
+Crediti al 31/12 Indicare il valore dei crediti che maturano alla fine dell’anno per
+(euro) vendite non ancora incassate.
+Per gli anni previsionali si suggerisce di stimare i crediti sulla base dei
+tempi medi di incasso applicati ai clienti.
+Rimanenze finali Costituiscono rimanenze finali le quantità di prodotto disponibile alla
+(q.tà) fine dell’anno in quanto non destinata nei diversi possibili utilizzi
+(reimpiego, trasformazione, vendita). Il sistema restituisce in
+automatico il valore delle rimanenze calcolato dalle quantità indicate
+nei campi precedenti (Rim. Iniziale + produzione totale – venduta –
+reimpiegata – trasformata).
+Rimanenze al 31/12 Indicare il valore complessivo da attribuire alle rimanenze finali. Il
+(euro) sistema compila in automatico il campo valorizzando le rimanenze al
+prezzo di vendita indicato nel campo precedente. Il valore così
+attribuito può essere modificato riportando un diverso valore,
+stimato ad esempio sui costi di produzione.
+Ricavi vegetali – Trasformati
+Vanno inseriti i prodotti ottenuti dalla trasformazione dei prodotti vegetali indicati nelle maschere
+precedenti.
+L’inserimento andrà effettuato se per tali prodotti trasformati si intende registrare una o più delle seguenti
+operazioni di gestione:
+- un magazzino iniziale e/o finale del prodotto trasformato;
+- una produzione ottenuta nell’anno come risultato del processo di trasformazione aziendale;
+- la vendita del prodotto trasformato.
+Per l’inserimento dei dati è necessario selezionare la produzione vegetale di riferimento nel primo menu a
+tendina ed indicare nella casella di testo il trasformato ottenuto. Il primo menu a tendina riporta solo le
+coltivazioni indicate nella maschera Ricavi produzioni vegetali
+La maschera di inserimento dati visualizzerà come compilabili solo gli anni nei quali è stata indicata una
+quantità di prodotto vegetale da trasformare (vedi maschera Ricavi produzioni vegetali.).
+25
+[PAGE 27]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+Si richiede di compilare solo gli anni di interesse, lasciando vuoti gli altri anni. Per un approfondimento sulle
+regole per il salvataggio della maschera si veda Nota 1 – Salvataggio dati
+Per ciascun anno la maschera riporta i campi relativi a tutte le operazioni potenzialmente verificabili nella
+gestione aziendale (magazzino iniziale e finale, produzione, vendita o altri utilizzi).
+I campi presenti nella maschera sono i seguenti:
+UM materia prima Scegliere l’unità di misura della materia prima
+Materia prima prodotta Viene indicata in automatico la quantità di prodotto vegetale
+(q.tà) destinata alla trasformazione per la coltivazione vegetale (vedi
+maschera Ricavi-prodotti vegetali). Si raccomanda di modificare il
+dato solo in casi particolari.
+Materia prima acquistata Indicare la quantità di materia prima acquistata
+(q.tà)
+Coefficiente di trasformazione Indicare il coefficiente tecnici di trasformazione della materia prima
+(%)
+UM prodotto trasformato Scegliere l’unità di misura del prodotto trasformato
+Rimanenze iniziali Inserire la quantità di prodotto trasformato presente in magazzino al
+(q.tà) 01/01 di ciascun anno, rinveniente dall’anno precedente.
+La cella risulterà compilabile solo al primo anno della timeline
+Produzione totale Indicare la quantità di trasformato ottenuta nell’anno
+Quantità venduta Indicare la quantità venduta entro l’anno.
+Per la definizione di vendita si rimanda alla Nota 2 – Ricavi delle
+vendite
+Prezzo unitario Indicare il prezzo unitario di vendita, da esprime nella stessa unità di
+misura della quantità prodotta.
+Crediti al 31/12 Indicare il valore dei crediti che maturano alla fine dell’anno per
+(valore) vendite non ancora incassate.
+Per gli anni previsionali si suggerisce di stimare i crediti sulla base dei
+tempi medi di incasso applicati ai clienti.
+Rimanenze finali Costituiscono rimanenze finali le quantità di prodotto disponibile alla
+(q.tà) fine dell’anno in quanto non ancora venduto.
+Il sistema calcola in automatico la quantità delle rimanenze finali
+come risultato della differenza (quantità rimanenze iniziali + quantità
+prodotta - quantità venduta).
+Rimanenze al 31/12 Indicare il valore complessivo da attribuire alla quantità di prodotto
+(valore) indicata nelle rimanenze finali.
+Il sistema compila in automatico il campo valorizzando le rimanenze
+al prezzo di vendita indicato nel campo corrispondente. Il valore così
+attribuito può essere modificato riportando un diverso valore,
+stimato ad esempio sui costi di produzione.
+Ricavi forestali – produzione
+Vanno inserite le produzioni forestali condotte in azienda. L’inserimento andrà effettuato se per tali
+produzioni si intende registrare, in uno o più anni, una o più delle seguenti operazioni di gestione:
+- un magazzino di prodotti finiti iniziale e/o finale;
+- una produzione ottenuta nell’anno sulla superficie agricola;
+- la vendita/reimpiego/trasformazione del prodotto disponibile.
+Per l’inserimento dei dati è necessario selezionare la produzione di riferimento mediante la compilazione
+dei menu a tendina.
+La maschera riporta i campi relativi a tutte le operazioni potenzialmente verificabili nella gestione aziendale
+(magazzino iniziale e finale, produzione, vendita o altri utilizzi).
+26
+[PAGE 28]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+Si richiede di compilare solo gli anni di interesse, lasciando vuoti gli altri anni. Per un approfondimento sulle
+regole di compilazione e il salvataggio della maschera si veda Nota 1 – Salvataggio dati
+I campi presenti nella maschera sono i seguenti:
+SAF (HA) Indicare la superficie agricola forestale impiegata per la produzione,
+al netto delle tare.
+Unità di misura Indicare l’unità di misura del prodotto realizzato
+Rimanenze iniziali Inserire le rimanenze, in quantità, di prodotto presente in magazzino
+(q.tà) al 01/01 di ciascun anno, rinveniente dall’anno precedente.
+La cella risulterà compilabile solo al primo anno della time line
+Quantità prodotta Indicare la quantità di prodotto ottenuto nell’anno
+Quantità venduta Indicare la quantità venduta entro l’anno.
+Per la definizione di vendita si rimanda alla Nota 2 – Ricavi delle
+vendite
+Prezzo unitario Indicare il prezzo unitario di vendita, da esprime nella stessa unità di
+misura della quantità prodotta.
+Crediti al 31/12 Indicare il valore dei crediti che maturano alla fine dell’anno per
+(euro) vendite non ancora incassate.
+Per gli anni previsionali si suggerisce di stimare i crediti sulla base dei
+tempi medi di incasso praticati ai clienti.
+Rimanenze finali Costituiscono rimanenze finali le quantità di prodotto disponibile alla
+(q.tà) fine dell’anno in quanto non ancora venduto.
+Rimanenze al 31/12 Indicare il valore complessivo da attribuire alle rimanenze finali.
+(euro)
+Ricavi animali – allevamenti
+Indicare gli allevamenti di animali presenti in azienda rilevando per ciascun anno la consistenza (iniziale e
+finale) e i movimenti in entrata e in uscita (acquisti, nascite, vendite, morti).
+L’inserimento andrà effettuato negli anni in cui risulta presente un allevamento. Gli allevamenti vanno
+rilevati per categoria di allevamento (bovini da latte, caprini, ovini ecc.) e, nell’ambito di ciascuna di esse,
+per tipologia di capi (ad es. vacche, manze, manzette ecc.).
+Per l’inserimento dei dati è necessario selezionare la categoria di allevamento e la tipologia di capo tra
+quelle proposte.
+La maschera riporta i campi relativi a tutte le operazioni potenzialmente verificabili nella gestione aziendale
+(capi all’inizio e alla fine dell’anno, acquisti, nascite, morti, trasformati ecc.), è necessario compilare solo i
+campi di interesse e valorizzare a zero tutti gli altri campi.
+Per un approfondimento sulle regole di compilazione e il salvataggio della maschera si veda Nota 1 –
+Salvataggio dati
+I campi presenti nella maschera sono i seguenti:
+Categoria Selezionare la specie di animale
+Tipologia Selezionare la tipologia
+Tipologia capitale Indicare “capitale fisso” se i capi della Ad esempio, le fattrici e i capi destinati
+tipologia selezionata sono in prevalenza alla rimonta interna sono da classificare
+destinati a permanere in azienda oltre un come “capitale fisso”. Mentre i vitelli
+anno. destinati prevalentemente alla vendita
+Indicare “capitale circolante” se i capi della sono da classificare come “capitale
+tipologia selezionata sono in prevalenza circolante”.
+destinati ad essere ceduti entro un anno.
+Consistenza iniziale capi Indicare il numero dei capi presenti in La consistenza iniziale dovrà coincidere
+27
+[PAGE 29]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+(Num.) azienda ad inizio anno (prima che abbia inizio con la consistenza finale che si è
+la gestione annuale) indicata nell’anno precedente.
+Consistenza iniziale valore Inserire il valore complessivo dei capi indicati
+(€) al campo precedente
+Consistenza finale capi Inserire il numero dei capi presenti in
+(Num.) azienda alla fine dell’anno (al termine della
+gestione annuale)
+Consistenza finale valore Inserire il valore complessivo dei capi indicati
+(€) al campo precedente.
+Nascite capi Indicare il numero di capi nati nel corso
+(Num.) dell’anno per la tipologia selezionata (es.
+nascita di 20 vitelli)
+Acquisti capi Indicare il numero di capi acquistati nel corso
+(Num.) dell’anno. Per la tipologia selezionata (ad es.
+acquisto di 10 vitelli)
+Acquisti valore Indicare il costo sostenuto per l’acquisto dei .
+(€) capi indicati al campo precedente.
+Vendite capi Indicare il numero capi venduti nel corso
+(Num.) dell’anno per la tipologia selezionata.
+Vendite valore Inserire il ricavo relativo alla vendita dei capi
+(€) indicati al campo precedente.
+Per la definizione di vendita si rimanda alla
+Nota 2 – Ricavi delle vendite
+Trasformati/morti capi Indicare il numero di capi che nel corso I ricavi relativi alla vendita di prodotti
+(Num.) dell’anno sono destinati alla trasformazione, dell’allevamento ottenuti dai capi
+compresi il numero di capi morti. destinati alla trasformazione vanno
+valorizzati nella maschera Ricavi -
+trasformati animali”
+Consistenza media annua Indicare la consistenza media annua di stalla La consistenza media annua deve essere
+(Num.) per la tipologia di capi selezionata calcolata tenendo a riferimento il
+numero di capi in stalla e la relativa
+permanenza.
+Nota 4 - Coerenza del numero dei capi in stalla
+Nell’ambito di una categoria di allevamento è necessario prestare attenzione al numero dei capi indicati
+sulle diverse tipologie di capi. In tutti i casi è necessario che sia verificata la seguente condizione:
+N. consistenza iniziale + N. ascite + N. acquisti – N. morti e trasformati - N. consistenza finale = 0
+Ossia, i capi che vanno a formare la consistenza di stalla dell’anno (consistenza iniziale + Nascite + Acquisti)
+meno i capi che vengono dismessi nel corso dell’anno (morti e trasformati) meno i capi presenti in stalla a
+fine anno deve dare zero.
+La condizione deve essere verificata sull’intera categoria di allevamento e non sulla singola tipologia di
+capo.
+Al fine di verificare la coerenza dei dati dichiarati per ciascuna categoria di allevamento, è presente in fondo
+alla pagina la griglia Bilanciamento capi per categoria animale che esegue il controllo sopra riportato.
+Selezionando una categoria di allevamento viene visualizzata la griglia che riporta, per le singole tipologie di
+capi, il risultato restituito dalla seguente differenza:
+(Consistenza iniziale + Nascite + Acquisti) – Morti e trasformati - Consistenza finale
+Un valore positivo indica che per la tipologia di animale è cresciuto il numero di capi gestiti nel corso
+dell’anno. Un valore negativo indica invece che per la tipologia di animale è diminuito il numero di capi
+gestiti nel corso dell’anno.
+28
+[PAGE 30]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+Per l’intera categoria di allevamento (ad es. bovini da latte, ovini ecc.) la somma dei singoli risultati
+riportati in corrispondenza delle singole tipologie deve corrispondere a zero. Tale somma è riportata
+nella riga di totale in fondo alla tabella.
+Se i valori riportati in corrispondenza della riga di totale non sono zero in tutti gli anni, allora è necessario
+verificare i dati inseriti e apportare la correzione.
+Per i capi allevati con contratto di soccida vanno inseriti in questa maschera attribuendo un valore
+zero alla consistenza iniziale e finale di stalla. Mentre andranno valorizzate le cessioni, al fine di
+rilevare un ricavo pari al compenso riconosciuto all’azienda sui capi allevati.
+Ricavi animali – trasformati
+Vanno inseriti i prodotti trasformati ottenuti nell’ambito dell’attività zootecnica dichiarata nella maschera
+Ricavi animali - allevamenti.
+L’inserimento andrà effettuato se per tali prodotti si intende registrare, in uno o più anni, una o più delle
+seguenti operazioni della gestione:
+- un magazzino iniziale o finale in quantità e/o valore;
+- una quantità di prodotto ottenuta come risultato del processo produttivo dell’anno;
+- la vendita di prodotto o altra diversa destinazione tra quelle previste.
+Per l’inserimento è necessario innanzitutto selezionare nei menu a tendina la categoria di allevamento e
+successivamente digitare nella casella il nome del trasformato.
+Nella maschera di inserimento dati risulteranno compilabili solo gli anni per i quali è stata dichiarata una
+consistenza di capi in stalla (vedi Ricavi-animali allevamenti).
+La maschera riporta i campi relativi a tutte le operazioni potenzialmente verificabili (produzione ottenuta
+nell’anno, vendita, magazzino iniziale e finale ecc.), di questi è necessario compilare solo i campi di
+interesse e valorizzare a zero tutti gli altri campi.
+Per un approfondimento sulle regole di compilazione e di salvataggio dei dati si veda Nota 1 – Salvataggio
+dati.
+I campi presenti nella maschera sono i seguenti:
+Categoria Selezionare la tipologia di prodotto
+Materia prima prodotta Indicare la quantità di materia prima ottenuta dall’allevamento e
+(q.tà) reimpiegata nel processo di trasformazione
+Materia prima acquistata Indicare la quantità di materia prima acquistata sul mercato e
+(q.tà) impiegata nel processo di trasformazione.
+Coefficiente di trasformazione Indicare il coefficiente tecnico di trasformazione della materia prima
+(%)
+UM prodotto trasformato Scegliere l’unità di misura del prodotto trasformato
+Rimanenze iniziali Inserire la quantità di prodotto trasformato presente in magazzino al
+(q.tà) 01/01 di ciascun anno, rinveniente dall’anno precedente.
+La cella risulterà compilabile solo al primo anno della time line
+Produzione totale Indicare la quantità di prodotto trasformato realizzato nell’anno
+Quantità venduta Indicare la quantità di prodotto trasformato venduto entro l’anno.
+Per la definizione di vendita si rimanda alla Nota 2 – Ricavi delle
+vendite
+Prezzo unitario Indicare il prezzo unitario di vendita, da esprime nella stessa unità di
+misura della quantità prodotta.
+Crediti al 31/12 Indicare il valore dei crediti che maturano alla fine dell’anno per
+29
+[PAGE 31]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+(€) vendite non ancora incassate.
+Per gli anni previsionali si suggerisce di stimare i crediti sulla base dei
+tempi medi di incasso praticati ai clienti.
+Rimanenze finali Costituiscono rimanenze finali le quantità di prodotto disponibile alla
+(q.tà) fine dell’anno in quanto non ancora venduto.
+Il sistema calcola in automatico la quantità delle rimanenze finali
+come risultato della differenza (rimanenze iniziali + quantità
+prodotta - quantità venduta).
+Rimanenze al 31/12 Indicare il valore complessivo da attribuire alla quantità di prodotto
+(€) indicata nelle rimanenze finali.
+Il sistema compila in automatico il campo valorizzando le rimanenze
+al prezzo di vendita indicato nel campo corrispondente. Il valore così
+attribuito può essere modificato riportando un diverso valore,
+stimato ad esempio sui costi di produzione.
+Ricavi animali – produzione latte
+Vanno inserite le produzioni di latte ottenute dai capi presenti nell’allevamento e dichiarati nella maschera
+Ricavi-produzioni allevamenti.
+L’inserimento andrà effettuato se per tali produzioni si intende registrare, in uno o più anni, una o più delle
+seguenti operazioni della gestione:
+- una quantità di prodotto ottenuto come risultato del processo produttivo dell’anno;
+- la vendita del latte o la sua trasformazione.
+Per l’inserimento dei dati è necessario selezionare la tipologia di capo in lattazione tra quelli proposti nel
+menu a tendina (sono proposte solo le tipologie per le quali risultano presenti dei capi nella maschera
+Ricavi - animali animali).
+Nella maschera di inserimento dati risulteranno compilabili solo gli anni per i quali è stata dichiarata una
+consistenza di capi in stalla (vedi Ricavi - animali allevamenti).
+La maschera riporta i campi relativi a tutte le operazioni potenzialmente verificabili (produzione ottenuta
+nell’anno, vendita, trasformazione ecc.), di questi è necessario compilare solo i campi di interesse e
+valorizzare a zero tutti gli altri campi.
+Per un approfondimento sulle regole di compilazione e di salvataggio dei dati si veda Nota 1 – Salvataggio
+dati
+I campi presenti nella maschera sono i seguenti
+Latte Selezionare la tipologia di latte tra quelle proposte.
+Le voci proposte dipendono dalle tipologie di allevamenti dichiarati
+nella maschera “Ricavi produzioni allevamenti”
+UM prodotto trasformato Scegliere l’unità di misura
+Numero capi totale Indicare il numero medio di capi in lattazione nell’anno
+Produzione unitaria Indicare la quantità media di latte per capo in lattazione
+Produzione trasformata Indicare la quantità di produzione totale impiegata in azienda per
+l’ottenimento di prodotto trasformato
+Prezzo unitario Indicare il prezzo unitario di vendita del latte, da esprime nella stessa
+unità di misura della quantità prodotta.
+Crediti al 31/12 Indicare il valore complessivo dei crediti che maturano alla fine
+(€) dell’anno per vendite non ancora incassate.
+Per gli anni previsionali si suggerisce di stimare i crediti sulla base dei
+tempi medi di incasso praticati ai clienti.
+30
+[PAGE 32]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+Ricavi animali – altri prodotti da allevamenti
+Vanno inseriti i prodotti ottenuti nell’ambito dell’attività zootecnica non classificabili nelle tipologie trattate
+nelle precedenti maschere. Rientrano in questa tipologia ad esempio: le uova, il pellame, i sottoprodotti
+dell’allevamento.
+L’inserimento andrà effettuato se per tali prodotti si intende registrare, in uno o più anni, una o più delle
+seguenti operazioni della gestione:
+- un magazzino iniziale o finale;
+- una quantità di prodotto ottenuta come risultato del processo produttivo dell’anno;
+- la vendita di prodotto o altra diversa destinazione tra quelle previste.
+Per l’inserimento è necessario innanzitutto selezionare nei menu a tendina la categoria di allevamento e
+successivamente digitare nella casella il nome del trasformato.
+Nella maschera di inserimento dati risulteranno compilabili solo gli anni per i quali è stata dichiarata una
+consistenza di capi in stalla (vedi Ricavi-produzioni allevamenti).
+La maschera riporta i campi relativi a tutte le operazioni potenzialmente verificabili (produzione ottenuta
+nell’anno, vendita, magazzino iniziale e finale ecc.), di questi è necessario compilare solo i campi di
+interesse e valorizzare a zero tutti gli altri campi.
+Per un approfondimento sulle regole di compilazione e di salvataggio dei dati si veda Nota 1 – Salvataggio
+dati
+I campi presenti nella maschera sono i seguenti
+Specie animale Selezionare la categoria di allevamento nell’ambito del quale è
+ottenuto il prodotto.
+Il menu a tendina riporta solo le categorie di animali dichiarate
+nella consistenza di stalla
+Prodotto Specificare il prodotto digitando il testo nell’apposita casella
+UM Selezionare l’unita di misura del prodotto
+Rimanenze iniziali 01/01 Inserire la quantità di prodotto presente in magazzino al 01/01
+(Q.tà) di ciascun anno (prima che abbia inizio la gestione dell’anno).
+La cella risulterà compilabile solo al primo anno della timeline,
+mentre per gli anni successivi viene indicato in automatico la
+quantità che risulta come rimanenza finale dell’anno
+precedente.
+Q.tà prodotta Inserire la quantità di produzione ottenuta nell’anno
+Q.tà venduta Indicare la quantità venduta entro l’anno.
+Per la definizione di vendita si rimanda alla Nota 2 – Ricavi
+delle vendite
+Prezzo unit. Indicare il prezzo unitario di vendita, da esprimere nella stessa
+(€) unità di misura della quantità prodotta.
+Crediti al 31/12 Indicare il valore dei crediti che maturano alla fine dell’anno
+(€) per vendite (comprensive di iva) non ancora incassate.
+Per gli anni previsionali si suggerisce di stimare i crediti sulla
+base dei tempi medi di incasso praticati ai clienti.
+Rimanenze al 31/12 Costituiscono rimanenze finali la quantità di prodotto
+(Q.tà) disponibile in magazzino alla fine dell’anno in quanto non
+ancora venduto.
+Il sistema calcola in automatico la quantità delle rimanenze
+finali come risultato della differenza (rimanenze iniziali +
+quantità prodotta - quantità venduta).
+Rimanenze al 31/12 Indicare il valore complessivo da attribuire alla quantità di
+(€) prodotto indicata come rimanenze finali.
+Il sistema compila in automatico il campo valorizzando le
+31
+[PAGE 33]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+rimanenze al prezzo di vendita indicato nel campo
+corrispondente. Il valore così attribuito può essere modificato
+riportando un diverso valore, stimato ad esempio sui costi di
+produzione.
+Ricavi attività connesse
+Rientrano in questa categoria le attività di produzione di beni o di erogazione servizi connesse all’attività
+agricola principale.
+Sono da considerarsi attività connesse:
+- la produzione di beni non agricoli realizzati prevalentemente con l’impiego di prodotti ottenuti dalla
+coltivazione dei fondi o dall’allevamento di animali che sono nella disponibilità dell’azienda;
+- le attività svolte mediante l’utilizzo di beni strumentali impiegati prevalentemente nell’attività
+agricola principale.
+Le attività/produzioni presenti in azienda che non rientrano nelle due tipologie sopra descritte sono da
+classificarsi tra le attività extra caratteristiche e pertanto vanno inserite nelle maschere presenti nel menu
+Oneri e proventi dell’area extra-caratteristica (vedi Menu – Oneri e proventi).
+L’inserimento delle attività connesse andrà effettuato se per tali attività si intende registrare, in uno o più
+anni, una o più delle seguenti operazioni della gestione:
+- un magazzino iniziale o finale in quantità e/o valore;
+- una quantità di prodotto ottenuta come risultato del processo produttivo dell’anno;
+- la vendita di prodotto o l’erogazione di un servizio.
+Per l’inserimento dei dati è necessario innanzitutto selezionare la tipologia di attività nel primo menu a
+tendina e successivamente digitare all’interno della casella di testo un descrittivo che identifica il
+prodotto/attività.
+La maschera riporta i campi relativi a tutte le operazioni potenzialmente verificabili (produzione ottenuta
+nell’anno, vendita, magazzino iniziale e finale ecc.), di questi è necessario compilare solo i campi di
+interesse e valorizzare a zero tutti gli altri campi.
+Per un approfondimento sulle regole di compilazione e di salvataggio dei dati si veda Nota 1 – Salvataggio
+dati.
+I campi presenti nella maschera sono i seguenti
+Attività Selezionare l’attività tra quelle proposte nel menu a tendina
+Dettaglio Specificare un dettaglio digitando il testo nell’apposita casella
+UM Scegliere l’unità di misura
+Rimanenze iniziali Indicare la quantità di prodotto, relativo all’attività connessa
+(q.tà) indicata, presente in magazzino al 01/01 di ciascun anno e
+rinveniente dall’anno precedente.
+La cella risulterà compilabile solo al primo anno della timeline
+Quantità prodotta Indicare la quantità di prodotto/attività ottenuto o realizzato
+nell’anno
+Quantità venduta Indicare la quantità di prodotto venduto entro l’anno.
+La quantità massima vendibile corrisponde alla somma della
+quantità presente nel magazzino iniziale e di quella prodotta
+nell’anno.
+Nel caso di attività/servizio indicare la quantità erogata che
+necessariamente deve corrispondere al valore indicato nel campo
+precedente.
+Per la definizione di vendita si rimanda alla Nota 2 – Ricavi delle
+32
+[PAGE 34]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+vendite
+Prezzo unitario Indicare il prezzo unitario di vendita del prodotto/servizio.
+Crediti al 31/12 Indicare il valore dei crediti che maturano alla fine dell’anno per
+(€) vendite non ancora incassate.
+Per gli anni previsionali si suggerisce di stimare i crediti sulla base dei
+tempi medi di incasso praticati ai clienti.
+Rimanenze finali Costituiscono rimanenze finali la quantità di prodotto disponibile alla
+(q.tà) fine dell’anno in quanto non ancora venduto.
+Il sistema calcola in automatico la quantità delle rimanenze finali
+come risultato della differenza (rimanenze iniziali + quantità
+prodotta - quantità venduta).
+Rimanenze al 31/12 Indicare il valore complessivo da attribuire alla quantità di prodotto
+(€) indicata nelle rimanenze finali.
+Il sistema compila in automatico il campo valorizzando le rimanenze
+al prezzo di vendita indicato. È possibile modificare tale valore,
+attribuendo ad esempio alle rimanenze un valore vicino al costo
+sostenuto per la produzione.
+Ricavi agriturismo
+Vanno inserite tutte le attività e le produzioni che rientrano nell’attività agrituristica.
+L’inserimento andrà effettuato se per tali attività si intende registrare, in uno o più anni, una o più delle
+seguenti operazioni della gestione:
+- un magazzino iniziale o finale di prodotti finiti;
+- una quantità di prodotto ottenuta come risultato del processo produttivo dell’anno;
+- la vendita di prodotto o altra diversa destinazione tra quelle previste, l’erogazione di un servizio.
+Per l’inserimento dei dati è necessario selezionare la tipologia di attività nel primo menu a tendina.
+La maschera riporta i campi relativi a tutte le operazioni potenzialmente verificabili (produzione ottenuta
+nell’anno, vendita, magazzino iniziale e finale ecc.), di questi è necessario compilare solo i campi di
+interesse e valorizzare a zero tutti gli altri campi.
+Per un approfondimento sulle regole di compilazione e di salvataggio dei dati si veda Nota 1 – Salvataggio
+dati.
+I campi presenti nella maschera sono i seguenti
+Attività Selezionare l’attività tra quelle proposte nel menu a tendina
+UM Scegliere l’unità di misura
+Rimanenze iniziali Indicare la quantità di prodotto, relativo all’attività connesse
+(q.tà) indicata, presente in magazzino al 01/01 di ciascun anno e
+rinveniente dall’anno precedente.
+La cella risulterà compilabile solo al primo anno della timeline
+Quantità giornaliera Indicare la quantità media giornaliera di prodotto/attività venduto o
+realizzato
+Impiego medio annuale Indicare il numero di giornate in cui viene realizzata l’attività nel
+(gg) corso dell’anno.
+Prezzo unitario Indicare il prezzo unitario di vendita del prodotto/servizio.
+Es. Attività di calcetto erogata mediamente 5 ore al giorno per 150
+giorni l’anno, al prezzo di 60 euro l’ora:
+Attività Calcetto
+U.M. ore
+Quantità 5
+33
+[PAGE 35]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+Impiego medio (gg) 150
+Prezzo unitario 60
+Crediti al 31/12 Indicare il valore dei crediti che maturano alla fine dell’anno per
+(€) vendite non ancora incassate.
+Per gli anni previsionali si suggerisce di stimare i crediti sulla base dei
+tempi medi di incasso praticati ai clienti.
+Premi
+In questa maschera vanno indicati i singoli premi in conto produzione a cui l’azienda accede annualmente.
+Il valore dei premi andrà attribuito all’anno di competenza, a prescindere se l’incasso avviene entro la fine
+dell’anno o negli anni successivi.
+Ricavi da vendite (agricoltura modello sintetico e agroindustria)
+La maschera si abilita solo per le Misure PSR configurate in uno dei seguenti modi:
+- Tipologia azienda = Agricoltura e attività connesse e Modello = Sintetico
+- Tipologia di azienda = Agroindustria e altri settori
+La maschera sostituisce le precedenti e richiede l’inserimento di tutti i ricavi ottenuti dalla vendita di
+prodotti e dall’erogazione di servizi che rientrano nell’attività tipica dell’azienda (agricola e agroindustriale).
+L’inserimento andrà effettuato se per tali produzioni/attività si intende registrare, in uno o più anni, una o
+più delle seguenti operazioni:
+- un magazzino iniziale o finale in quantità e/o valore;
+- una quantità di prodotto ottenuta come risultato del processo produttivo dell’anno;
+- la vendita di prodotto (o altra diversa destinazione tra quelle previste), l’erogazione dell’attività.
+Per un approfondimento sul concetto di Ricavo di vendita si veda Nota 2 - Ricavi dalle vendite
+L’inserimento dei prodotti/attività andrà effettuato classificando gli stessi per ciascun settore/gruppo
+omogeneo:
+- nell’impresa agricola, settori: vegetali, animali, trasformati, forestali, agriturismo, attività connesse.
+- nell’impresa agroindustriale, gruppi: Produzioni agroindustria A, produzioni agroindustriali B, ecc.
+Per gruppo si intende una categoria di prodotto/attività realizzati nell’ambito della stessa linea di
+produzioni e che quindi presentano la stessa struttura dei costi.
+Per l’inserimento dei dati è necessario innanzitutto selezionare nel primo menu a tendina il gruppo nel
+quale rientra il prodotto/attività e successivamente digitare all’interno della casella a destra un descrittivo
+di dettaglio del prodotto/attività.
+La maschera riporta i campi relativi a tutte le operazioni potenzialmente verificabili (produzione ottenuta
+nell’anno, vendita, magazzino iniziale e finale ecc.), di questi è necessario compilare solo i campi di
+interesse e valorizzare a zero tutti gli altri campi.
+Per un approfondimento sulle regole di compilazione e di salvataggio dei dati si veda Nota 1 – Salvataggio
+dati.
+I campi presenti nella maschera sono i seguenti:
+Attività Selezionare una delle voci
+Dettaglio Specificare un dettaglio relativo al singolo bene/servizio o gruppo
+UM Scegliere l’unità di misura
+34
+[PAGE 36]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+Rimanenze iniziali Indicare la quantità di prodotto presente in magazzino al 01/01 del
+(q.tà) primo anno e rinveniente dall’anno precedente.
+La cella risulterà compilabile solo al primo anno della timeline
+Quantità prodotta Indicare la quantità di prodotto realizzato o servizio erogato
+nell’anno
+Quantità venduta Indicare la quantità di prodotto venduto erogato complessivamente
+nell’anno.
+La quantità massima di prodotto vendibile è dato dalla somma della
+quantità presente nel magazzino iniziale e della quantità prodotta
+nell’anno.
+Nel caso di attività/servizio indicare la quantità di sevizio
+complessivamente erogate nell’anno che necessariamente deve
+corrispondere con la quantità indicata nell’anno precedente.
+Per la definizione di vendita si rimanda alla Nota 2 – Ricavi delle
+vendite
+Prezzo unitario Indicare il prezzo unitario di vendita del prodotto/servizio.
+Crediti al 31/12 Indicare il valore dei crediti che maturano alla fine dell’anno per
+(€) vendite non ancora incassate.
+Per gli anni previsionali si suggerisce di stimare i crediti sulla base dei
+tempi medi di incasso praticati ai clienti.
+Rimanenze finali Costituiscono rimanenze finali la quantità di prodotto disponibile alla
+(q.tà) fine dell’anno in quanto non ancora venduto.
+Il sistema calcola in automatico la quantità delle rimanenze finali
+come risultato della differenza (rimanenze iniziali + quantità
+prodotta - quantità venduta).
+Valore unitario rimanenze Indicare il valore unitario attribuibile alle quantità in magazzino,
+riportata nel campo precedente. Il valore può essere stimato pari ad
+un valore prossimo al costo di produzione o, in caso di prodotti
+vegetali freschi vendibili entro l’anno successivo, al prezzo di
+vendita.
+Rimanenze al 31/12 Il sistema compila in automatico il campo sulla base della quantità di
+(€) rimanenze finali e del valore unitario riportati nei campi precedenti.
+Menu - Costi per materie prime
+Dal pulsante Costi materie prime si accede alle maschere dedicate ai costi per materie prime e agli altri
+costi diretti attribuibili alle produzioni/attività inserite in Ricavi.
+La compilazione delle maschere dei Costi materie prime deve avvenire solo dopo aver compilato le
+maschere dei ricavi. Infatti solo dopo aver dichiarato le produzioni presenti in azienda, sarà
+possibile selezionare i prodotti e le attività per l’attribuzione dei costi.
+Nota 5 – Il consumo di materia prima e altri fattori di produzione
+La grandezza di costo considerata ai fini della determinazione del reddito netto di esercizio (risultato di
+Conto economico) è rappresentata dai consumi delle materie prime e altri costi diretti sulla produzione
+realizzata nell’anno e non dagli acquisti effettuati nello stesso anno.
+È importante pertanto prestare attenzione nella compilazione delle maschere comprese in Costi delle
+materie prime e altri costi diretti.
+Il consumo di materia prima è dato dalla seguente differenza:
+35
+[PAGE 37]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+Consumo di materia prima = (Rimanenze iniziali + Acquisti dell’anno) – Rimanenze finali
+Il consumo viene a coincidere con l’ammontare delle materie prime di cui si è dotata l’azienda e che non
+risulta presente nel magazzino alla fine dell’anno.
+Di conseguenza, il conto economico andrà a rilevare un consumo di merce anche in mancanza di acquisti
+effettivi nell’anno, nel caso in cui il valore indicato come rimanenza finale risulta inferiore al valore
+attribuito alla rimanenza iniziale.
+Così come il conto economico potrà non rilevare un consumo di merce, anche se in presenza di acquisti
+realizzati nell’anno, nel caso in cui il valore risulti un incremento delle rimanenze finali rispetto alle
+rimanenze iniziali di un importo pari al valore degli acquisti realizzati nell’anno.
+L’elenco delle maschere proposto nella sezione Costi materie prime varia a seconda del modello di business
+plan (Analitico o Sintetico) scelto nella maschera Info Progetto.
+Per le Misure PSR configurate nel seguente modo
+- “Tipologia azienda: Agricoltura e attività connesse” e “Modello: analitico”
+il menu costi prevede le seguenti maschere:
+Per le Misure PSR configurate in uno dei seguenti modi:
+- “Tipologia azienda: Agricoltura e attività connesse” e “Modello: sintetico”
+- “Tipologia di azienda: Agroindustria e altri settorI”
+la menu costi prevede soltanto una maschera:
+Nota 6 – Calcolo dell’incidenza percentuale dei costi
+All’interno di ciascuna maschera dei costi compresi in questa sezione è presente in fondo alla pagina la
+griglia di calcolo dell’incidenza percentuale del costo. La griglia visualizza per ciascuna voce di costo inserita
+l’incidenza, in percentuale, di tale costo rispetto al valore delle quantità di prodotto realizzate nell’anno,
+come risulta dichiarato nella maschera dei Ricavi per il corrispondente prodotto/attività nel medesimo
+anno.
+Costi Vegetali – materie prime
+Vanno indicate le materie prime impiegate nella fase di produzione del vegetale.
+L’inserimento andrà effettuato se si intende registrare, in uno o più anni, uno o più delle seguenti
+operazioni:
+- un acquisto di materia prima;
+- un consumo di materia prima;
+36
+[PAGE 38]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+- magazzino iniziale e finale.
+Per una corretta determinazione di tali operazioni si veda Nota 5 – Il consumo di materia prima e altri
+fattori di produzione.
+Per l’inserimento dei dati è necessario selezionare nel primo menu a tendina la coltivazione vegetale a cui si
+riferisce il costo.
+I campi presenti nella maschera sono i seguenti:
+Coltivazione Selezionare la coltivazione alla quale va attribuito il costo (il menu
+propone le coltivazioni indicate nella maschera Ricavi produzioni
+vegetali).
+Sementi e piantine Indicare il valore del totale acquisti in sementi/piantine realizzati
+(€) nell’anno per essere impiegati nella coltivazione selezionata.
+Concimi € Indicare il valore del totale acquisti in concimi realizzati nell’anno per
+essere impiegati nella coltivazione selezionata.
+Prodotti fitosanitari € Indicare il valore del totale acquisti in prodotti fitosanitari realizzati
+nell’anno per essere impiegati nella coltivazione selezionata.
+Rimanenze iniziali Indicare il valore dell’eventuale materia prima presente in
+(€) magazzino al 01/01 di ciascun anno e rinveniente dall’anno
+precedente.
+La cella risulterà compilabile solo al primo anno della time line
+Rimanenze al 31/12 Indicare il valore complessivo delle rimanenze finali di materie
+(€) prime.
+Nella parte finale della maschera è possibile consultare i valori delle incidenze percentuali dei costi rispetto
+al valore della produzione realizzata nello stesso anno (sulla modalità di calcolo si veda Nota 6 – Calcolo
+dell’incidenza percentuale dei costi). Rispetto a questi valori di percentuale, il sistema effettua un controllo
+di congruità sui dati di riferimento. A tal proposito si veda la Nota 3 - Dati di riferimento sulle produzioni
+vegetali.
+Costi Vegetali – altri costi diretti
+Vanno indicati i costi sostenuti per tutti gli altri fattori diretti di produzione (tangibili o intangibili), diversi da
+quelli inseriti nella maschera delle materie prime, impiegati nella fase di produzione vegetale.
+Sono da considerare fattori diretti di produzione i mezzi tecnici e servizi esterni impiegati nel
+processo produttivo di un singolo prodotto oppure pro quota a più prodotti. Possono rientrare in
+questa categoria le componenti, i materiali di consumo, le lavorazioni esterne, gli imballaggi ecc.
+L’inserimento andrà effettuato se si intende registrare, in uno o più anni, uno o più delle seguenti
+operazioni:
+- un acquisto di materia prima o altro fattore di produzione;
+- un consumo di materia prima o altro fattore di produzione;
+- magazzino iniziale e finale relativo alla materia prima o altro fattore tangibile.
+Per una corretta determinazione di tali operazioni si veda Nota 5 – Il consumo di materia prima e altri
+fattori di produzione.
+Per l’inserimento è necessario innanzitutto selezionare la coltivazione nel primo menu a tendina (il menu
+riporta solo le categorie dichiarate in Ricavi–produzioni vegetali) e successivamente digitare all’interno
+della casella di testo il nome che indentifichi il costo.
+I campi presenti nella maschera sono i seguenti:
+37
+[PAGE 39]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+Costo totale Indicare il valore complessivo dei consumi dell’anno.
+(€)
+Costi per Vegetali – trasformati
+Vanno indicati i costi per materie prime ed altri fattori diretti di produzione, tangibili o intangibili, impiegati
+nella fase di trasformazione del prodotto vegetale
+Sono da considerare fattori diretti di produzione i mezzi tecnici e servizi esterni impiegati nel
+processo produttivo di un singolo prodotto oppure pro quota a più prodotti. Possono rientrare in
+questa categoria le componenti, i materiali di consumo, le lavorazioni esterne, gli imballaggi ecc.
+L’inserimento andrà effettuato se si intende registrare, in uno o più anni, uno o più delle seguenti
+operazioni:
+- un acquisto di materia prima;
+- un consumo di materia prima;
+- magazzino iniziale e finale.
+Per una corretta determinazione di tali operazioni si veda Nota 5 – Il consumo di materia prima e altri
+fattori di produzione.
+Per l’inserimento è necessario digitare all’interno della casella di testo il nome che indentifichi il costo,
+dopo aver selezionato la coltivazione (nel primo menu a tendina) e il prodotto trasformato (nel secondo
+menu).
+I campi presenti nella maschera sono i seguenti:
+Trasformato Selezionare il prodotto trasformato al quale va attribuito il costo (il
+menu riporta i trasformati dichiarati nella maschera Ricavi
+trasformati vegetali).
+Descrizione Specificare un dettaglio che identifichi il tipo di costo
+Costo totale Indicare il valore del totale acquisti realizzati nell’anno per il tipo di
+€ costo indicato
+Rimanenze iniziali Indicare il valore dell’eventuale materia prima presente in
+(€) magazzino al 01/01 di ciascun anno e rinveniente dall’anno
+precedente.
+La cella risulterà compilabile solo al primo anno della time line
+Rimanenze al 31/12 Indicare il valore dell’eventuale materia prima presente in
+(€) magazzino alla fine dell’anno.
+La rimanenze finale di un anno verrà considerata come rimanenza
+iniziale all’anno successivo.
+Costi Forestali
+Vanno indicati i costi per materie prime ed altri fattori diretti di produzione, tangibili o intangibili, impiegati
+nelle produzioni forestali.
+Sono da considerare fattori diretti di produzione mezzi tecnici e servizi esterni impiegati nel
+processo produttivo di un singolo prodotto oppure pro quota a più prodotti. Possono rientrare in
+questa categoria le componenti, i materiali di consumo, le lavorazioni esterne, gli imballaggi ecc.
+L’inserimento andrà effettuato se si intende registrare, in uno o più anni, uno o più delle seguenti
+operazioni:
+- un acquisto di materia prima o altro fattore di produzione;
+38
+[PAGE 40]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+- un consumo di materia prima o altro fattore di produzione;
+- un magazzino iniziale e finale.
+Per una corretta determinazione di tali operazioni si veda Nota 5 – Il consumo di materia prima e altri
+fattori di produzione.
+Per l’inserimento è necessario digitare all’interno della casella di testo il nome che indentifichi il costo,
+dopo aver selezionato la produzione forestale (nel primo menu a tendina).
+I campi presenti nella maschera sono i seguenti:
+Coltivazione Selezionare la coltivazione forestale (il menu riporta le coltivazioni
+dichiarate nella maschera Ricavi trasformati vegetali).
+Descrizione Specificare un dettaglio che identifichi il tipo di costo
+Costo totale Indicare il valore del totale acquisti realizzati nell’anno per il tipo di
+(€) costo indicato
+Rimanenze iniziali Indicare il valore dell’eventuale materia prima presente in
+(€) magazzino al 01/01 di ciascun anno e rinveniente dall’anno
+precedente.
+La cella risulterà compilabile solo al primo anno della time line
+Rimanenze al 31/12 Indicare il valore dell’eventuale materia prima presente in
+(€) magazzino alla fine dell’anno.
+La rimanenze finale di un anno verrà considerata come rimanenza
+iniziale all’anno successivo.
+Costi Allevamenti – reimpieghi aziendali
+Questa maschera consente di determinare le Unità foraggere autoprodotte in azienda. È possibile indicare
+le unità foraggere solo se sono state indicate delle quantità reimpiegate sulle produzioni vegetali inserite
+nella maschera Ricavi produzioni vegetali
+Per ciascuno dei prodotti vegetali reimpiegati andranno specificate in questa maschera le unità foraggere
+unitarie ricavate dal prodotto vegetale.
+L’inserimento andrà effettuato per le produzione aziendali reimpiegate nell’allevamento. La
+compilazione della maschera è necessaria ai fini della corretta determinazione del Conto
+allevamenti incluso nelle stampe.
+L’indicazione invece della voce relativa alle unità foraggere unitarie è a discrezione dell’utente.
+Il calcolo delle unità foraggere prodotte risulta utile ai fini del confronto con il fabbisogno nutritivo dei capi
+in stalla e quindi, per differenza, del calcolo delle Unità foraggere da coprire mediante l’acquisto di foraggio
+e di mangime. Il calcolo del fabbisogno nutritivo dei capi e delle UF da acquistare gli alimenti avviene nella
+maschera successiva.
+I campi presenti nella maschera sono i seguenti
+Coltivazione Selezionare la coltivazione (il menu riporta solo le coltivazioni salvate
+nella maschera Ricavi- prod. vegetali per le quali è stata indicata una
+quantità reimpiegata).
+UM Indicare l’unità di misura
+Quantità Il campo viene automaticamente compilato con la quantità
+reimpiegata he risulta dalla maschera Ricavi- prod. vegetali sulla
+coltivazione selezionata
+UF unitarie Indicare le Unità Foraggere per unità di prodotto. Il campo viene
+compilato automaticamente con un valore standard. È possibile
+comunque modificare il valore suggerito.
+UF totali Vengono calcolate le unità foraggere totali
+39
+[PAGE 41]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+Costi Allevamenti – unità foraggere
+In questa maschera vanno indicate le quantità di mangime acquistato per l’alimentazione in stalla non
+garantita dalle produzioni vegetali autoprodotte dall’azienda e indicate nella maschera precedente.
+L’inserimento andrà effettuato se si intende registrare, in uno o più anni, uno o più delle seguenti
+operazioni:
+- un acquisto di alimenti;
+- un consumo di alimenti;
+- un magazzino iniziale e finale.
+Per una corretta determinazione di tali operazioni si veda Nota 5 – Il consumo di materia prima e altri
+fattori di produzione.
+E’ facoltà dell’utente calcolare le quantità di UF da acquistare sulla base del fabbisogno nutritivo
+dell’allevamento. Una volta selezionata la categoria dell’allevamento, all’interno della amschera
+viene visualizzato il fabbisogno netto, quantificato in automatico sulla base delle unità foraggere
+autoprodotte (da dichiarare nella maschera precedente) e del fabbisogno nutritivo sulla consistenza
+media di stalla e valori standard di fabbisogno.
+Sulla base del fabbisogno netto di UF si procederà all’inserimento di un quantitativo di mangime e
+di foraggi da acquistare che fornisca un apporto di UF adeguato.
+Categoria animale Selezionare la categoria animale (sono proposte le sole tipologie
+dichiarate nella maschera Ricavi animali - allevamenti)
+Alimento Selezionare l’alimento acquistato
+Fabbisogno annuo UF Il campo riporta il fabbisogno nutritivo netto sulla base del unità
+foraggere ottenute dai reimpieghi aziendali (vedi maschera
+precedente) e del numero di capi dichiarati sull’allevamento
+Quantità acquistata Indicare la quantità di alimento acquistata
+Prezzo unitario Indicare il costo unitario di acquisto
+UF unitarie (facoltativo) Inserire le Unità Foraggere per unità di alimento
+Rimanenze iniziali Indicare il valore dell’eventuale mangime presente in magazzino al
+(€) 01/01 di ciascun anno.
+La cella risulterà compilabile solo al primo anno della time line
+Rimanenze al 31/12 Indicare il valore dell’eventuale mangime presente in magazzino alla
+(€) fine dell’anno.
+La rimanenze finale di un anno verrà considerata come rimanenza
+iniziale all’anno successivo.
+Costi Allevamenti – altri costi diretti
+Vanno indicati i costi relativi agli altri fattori diretti di produzione (tangibili o intangibili), diversi dai foraggi e
+dal mangime, impiegati nella fase di allevamento degli animali.
+Sono da considerare fattori diretti di produzione i mezzi tecnici e servizi esterni impiegati nel
+processo produttivo di uno specifico allevamento oppure pro quota in più allevamenti. Possono
+rientrare in questa categoria le spese veterinarie, i materiali di consumo, le lavorazioni esterne, gli
+imballaggi ecc.
+L’inserimento andrà effettuato se si intende registrare, in uno o più anni, una o più delle seguenti
+operazioni:
+- un acquisto di materia prima o altro fattore di produzione;
+40
+[PAGE 42]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+- un consumo di materia prima o altro fattore di produzione;
+- magazzino iniziale e finale relativo alla materia prima o altro fattore tangibile.
+Per una corretta determinazione di tali operazioni si veda Nota 5 – Il consumo di materia prima e altri
+fattori di produzione.
+Per l’inserimento è necessario innanzitutto selezionare l’allevamento nel primo menu a tendina (il menu
+riporta solo le categorie dichiarate in Ricavi–produzioni animali) e successivamente digitare all’interno della
+casella di testo il nome che indentifichi il costo.
+I campi presenti nella maschera sono i seguenti:
+Categoria Selezionare la categoria di allevamento al quale va attribuito il costo
+(il menu riporta solo le tipologie dichiarate nella maschera Ricavi
+animali - allevamenti).
+Descrizione Specificare un dettaglio che identifichi il tipo di costo
+Costo totale Indicare il valore del totale acquisti e consumi realizzati nell’anno per
+(€) il tipo di costo indicato
+Costi Allevamenti – trasformati
+Vanno indicati tutti i costi (per materie prime ed altri fattori diretti di produzione) sostenuti nella fase di
+trasformazione dei prodotti dell’allevamento.
+Sono da considerare fattori diretti di produzione i mezzi tecnici e servizi esterni impiegati nel
+processo produttivo di uno specifico prodotto oppure pro quota a più prodotti. Possono rientrare
+in questa categoria le componenti, i materiali di consumo, le lavorazioni esterne, gli imballaggi ecc.
+L’inserimento andrà effettuato se si intende registrare, in uno o più anni, uno o più delle seguenti
+operazioni:
+- un acquisto di materia prima o altro fattore di produzione;
+- un consumo di materia prima o altro fattore di produzione;
+- magazzino iniziale e finale relativo alla materia prima o altro fattore tangibile.
+Per una corretta determinazione di tali operazioni si veda Nota 5 – Il consumo di materia prima e altri
+fattori di produzione.
+Per l’inserimento è necessario innanzitutto selezionare l’allevamento nel primo menu a tendina (il menu
+riporta solo le categorie dichiarate in Ricavi–produzioni animali), il prodotto trasformato, nel secondo
+menu, e successivamente digitare all’interno della casella di testo il nome che indentifichi il costo.
+I campi presenti nella maschera sono i seguenti:
+Trasformato Selezionare il prodotto trasformato al quale attribuire il costo (il
+menu riporta i trasformati dichiarati nella maschera Ricavi animali
+trasformati).
+Descrizione Specificare un dettaglio che identifichi il tipo di costo
+Costo totale Indicare il valore del totale acquisti realizzati nell’anno per il tipo di
+€ costo indicato
+Rimanenze iniziali Indicare il valore dell’eventuale materia prima presente in
+(€) magazzino al 01/01 di ciascun anno e rinveniente dall’anno
+precedente.
+La cella risulterà compilabile solo al primo anno della timeline
+Rimanenze al 31/12 Indicare il valore dell’eventuale materia prima presente in
+(€) magazzino alla fine dell’anno.
+41
+[PAGE 43]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+La rimanenze finale di un anno verrà considerata come rimanenza
+iniziale all’anno successivo.
+Costi Attività connesse
+Vanno indicati i costi sostenuti per materie prime e tutti gli altri fattori diretti di produzione (tangibili o
+intangibili) impiegati per le attività connesse (con esclusione dell’agriturismo)
+Sono da considerare fattori diretti di produzione i mezzi tecnici e servizi esterni impiegati per la
+realizzazione di una specifica attività oppure pro quota a più attività. Possono rientrare in questa
+categoria le componenti, i materiali di consumo, le lavorazioni esterne, gli imballaggi ecc.
+L’inserimento andrà effettuato se si intende registrare, in uno o più anni, uno o più delle seguenti
+operazioni:
+- l’acquisto di materia prima o altro fattore di produzione;
+- il consumo di materia prima o altro fattore di produzione;
+- un magazzino iniziale e finale relativo alla materia prima o altro fattore tangibile.
+Per una corretta determinazione di tali operazioni si veda Nota 5 – Il consumo di materia prima e altri
+fattori di produzione.
+Per l’inserimento è necessario innanzitutto selezionare l’attività nel primo menu a tendina (il menu riporta
+solo le categorie dichiarate in Ricavi–attività connesse) e successivamente digitare all’interno della casella
+di testo il nome che indentifichi il costo.
+I campi presenti nella maschera sono i seguenti:
+Settore Selezionare l’attività connessa al quale attribuire il costo (il menu
+riporta le attività dichiarate nella maschera Ricavi attività connesse).
+Descrizione Specificare un dettaglio che identifichi il tipo di costo
+Costo totale Indicare il valore del totale acquisti realizzati nell’anno per il tipo di
+€ costo indicato
+Rimanenze iniziali Indicare il valore dell’eventuale materia prima presente in
+(€) magazzino al 01/01 di ciascun anno e rinveniente dall’anno
+precedente.
+La cella risulterà compilabile solo al primo anno della time line
+Rimanenze al 31/12 Indicare il valore dell’eventuale materia prima presente in
+(€) magazzino alla fine dell’anno.
+La rimanenze finale di un anno verrà considerata come rimanenza
+iniziale all’anno successivo.
+Costi Agriturismo
+Vanno indicati i costi sostenuti per materie prime e tutti gli altri fattori diretti di produzione (tangibili o
+intangibili) impiegati per l’agriturismo.
+Sono da considerare fattori diretti di produzione i mezzi tecnici e servizi esterni impiegati per la
+realizzazione di una specifica attività dell’agriturismo oppure pro quota a più attività. Possono
+rientrare in questa categoria le componenti, i materiali di consumo, le lavorazioni esterne, gli
+imballaggi ecc.
+L’inserimento andrà effettuato se si intende registrare, in uno o più anni, uno o più delle seguenti
+operazioni:
+42
+[PAGE 44]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+- l’acquisto di materia prima o altro fattore di produzione;
+- il consumo di materia prima o altro fattore di produzione;
+- un magazzino iniziale e finale relativo alla materia prima o altro fattore tangibile.
+Per una corretta determinazione di tali operazioni si veda Nota 5 – Il consumo di materia prima e altri
+fattori di produzione.
+Per l’inserimento è necessario innanzitutto selezionare l’attività nel primo menu a tendina (il menu riporta
+solo le categorie dichiarate in Ricavi–agriturismo) e successivamente digitare all’interno della casella di
+testo il nome che indentifichi il costo.
+I campi presenti nella maschera sono i seguenti:
+Settore Selezionare l’attività connessa al quale attribuire il costo (il menu
+riporta le attività dichiarate nella maschera Ricavi attività connesse).
+Descrizione Specificare un dettaglio che identifichi il tipo di costo
+Costo totale Indicare il valore del totale acquisti realizzati nell’anno per il tipo di
+€ costo indicato
+Rimanenze iniziali Indicare il valore dell’eventuale materia prima presente in
+(€) magazzino al 01/01 di ciascun anno e rinveniente dall’anno
+precedente.
+La cella risulterà compilabile solo al primo anno della time line
+Rimanenze al 31/12 Indicare il valore dell’eventuale materia prima presente in
+(€) magazzino alla fine dell’anno.
+La rimanenze finale di un anno verrà considerata come rimanenza
+iniziale all’anno successivo.
+Costi materie prime (agricoltura modello sintetico e agroindustria)
+La maschera si abilita solo per le Misure PSR configurate in uno dei seguenti modi:
+- Tipologia azienda = Agricoltura e attività connesse e Modello = Sintetico
+- Tipologia di azienda = Agroindustria e altri settori
+Vanno indicati i costi sostenuti per materie prime e tutti gli altri fattori diretti di produzione (tangibili o
+intangibili) impiegati nelle attività/produzioni dichiarate nella maschera Ricavi da vendite.
+Sono da considerare fattori diretti di produzione i mezzi tecnici e servizi esterni impiegati per
+l’ottenimento di uno specifico prodotto o la realizzazione di specifiche attività oppure pro quota a
+più attività/prodotti. Possono rientrare in questa categoria le componenti, i materiali di consumo,
+le lavorazioni esterne, gli imballaggi ecc.
+Il caricamento dei costi andrà effettuato distintamente per ciascun settore/gruppo:
+- Nel caso modello agricoltura, settori: vegetali, animali, trasformati, forestali, agriturismo, attività
+connesse.
+- Nel caso di modello agroindustria, gruppi: Produzioni agroindustria A, produzioni agroindustriali B,
+ecc.
+L’inserimento andrà effettuato se si intende registrare, in uno o più anni, uno o più delle seguenti
+operazioni:
+- l’acquisto di materia prima o altro fattore di produzione;
+- il consumo di materia prima o altro fattore di produzione;
+- un magazzino iniziale e finale relativo alla materia prima o altro fattore tangibile.
+Per una corretta determinazione di tali operazioni si veda Nota 5 – Il consumo di materia prima e altri
+fattori di produzione.
+43
+[PAGE 45]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+Per l’inserimento è necessario innanzitutto selezionare l’attività nel primo menu a tendina (il menu riporta
+solo le categorie dichiarate in Ricavi–agriturismo) e successivamente digitare all’interno della casella di
+testo il nome che indentifichi il costo.
+I campi presenti nella maschera sono i seguenti:
+Attività Selezionare il gruppo di attività/settore al quale attribuire il costo (il
+menu riporta i settori dichiarati nella maschera dei Ricavi).
+Descrizione Specificare un dettaglio che identifichi il tipo di costo
+Costo totale Indicare il valore del totale acquisti realizzati nell’anno per il tipo di
+€ costo indicato
+Rimanenze iniziali Indicare il valore dell’eventuale materia prima presente in
+(€) magazzino al 01/01 di ciascun anno e rinveniente dall’anno
+precedente.
+La cella risulterà compilabile solo al primo anno della time line
+Rimanenze al 31/12 Indicare il valore dell’eventuale materia prima presente in
+(€) magazzino alla fine dell’anno.
+Le rimanenze finali di un anno verrà considerata come rimanenza
+iniziale all’anno successivo.
+Menu - Altri costi
+Nella sezione “Altri Costi” vanno indicati tutte le altre spese operative (fisse e variabili) e spese generali
+sostenute per lo svolgimento dell’attività d’impresa.
+IN generale, vanno indicati come “Altri costi”:
+- i costi che non rientrano nella funzione strettamente produttiva ma riguardano le altre aree
+funzionali (approvvigionamento, vendite, amministrazione, ecc.);
+- le spese generali dell’impresa (elettricità, utenze, contributi consortili, spese postali, spese per
+organi societari ecc.)
+- i costi diretti comuni a più prodotti/attività (ad es. trasporto, servizi esterni ecc.) e per i quali non è
+stato possibile procedere ad una ripartizione pro quota nelle maschere precedenti dei costi diretti.
+Costi - spese generali
+Vanno indicate le spese di natura fissa (pubblicità, contributi ecco.)
+Tipologia di costo Selezionare una delle voci elencate nel menu
+Importo Indicare il costo totale annuo per la voce di costo selezionata
+€
+Costi - altre spese aziendali
+Vanno indicate le spese di natura variabile (consulenze, manutenzione, elettricità ecc.) e per godimento di
+beni di terzi (noleggi, affitti ecc.).
+Tipologia di costo Selezionare una delle voci elencate nel menu
+Importo Indicare il costo totale annuo per la voce di costo selezionata
+€
+44
+[PAGE 46]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+Crediti v/clienti
+In questa sezione vengono riepilogati i crediti verso clienti sorti nel corso dell’anno in relazione ai ricavi
+derivanti da operazioni della gestione caratteristica a breve termine.
+Gli importi visualizzati nella tabella si riferiscono alle operazioni di vendita indicati nella sezione Ricavi per
+ciascuno degli anni. Tutti i crediti si considerano incassati entro la conclusione dell’anno successivo a quello
+nel quale sono sorti.
+Nel caso si voglia indicare un ammontare di crediti v/clienti maggiore rispetto a quello che deriva dai ricavi
+dell’anno è necessario indicare tale importo nella sezione “Bilanciamento Fonti – Impieghi”, compilando la
+voce “altri crediti a breve”.
+Tale operazione si rende necessaria per quei crediti v/clienti che non vengono incassati entro l’anno
+successivo a quello nel quale sono sorti oppure per quei crediti v/clienti maturati negli esercizi precedenti e
+non ancora incassati.
+Debiti commerciali
+In questa sezione vanno indicati i debiti nei confronti dei fornitori per le operazioni di acquisto di prodotti,
+merci e servizi della gestione corrente dell’impresa.
+Nella maschera di compilazione vanno indicati gli importi dell’ammontare complessivo dei debiti al 31/12 di
+ciascun anno, distinti per le diverse categorie elencate nella maschera.
+Nel caso si vogliano riportare debiti verso fornitori sorti per operazioni diverse da quelle indicate nelle
+maschere precedenti (Costi per materie prime, Altri costi) o per debiti verso fornitori sorti nelle gestioni
+precedenti, è necessario riportare tali valori all’interno della sezione “Bilanciamento Fonti – Impieghi”.
+Menu - Manodopera
+In questa sezione va determinato il costo della manodopera attraverso la quantificazione delle giornate
+lavoro impiegate in azienda e la quantificazione delle diverse componenti di costo (retribuzione oneri
+sociali). Tali elementi sono da riferirsi esclusivamente alle attività aziendali che rientrano nella gestione
+caratteristica.
+La spesa del personale eventualmente sostenuta per lo svolgimento di attività estranee all’attività tipica
+dell’azienda andrà indicata nella sezione degli oneri extra caratteristici, trattati più avanti.
+Fabbisogno manodopera
+In questa maschera vanno quantificate le giornate di lavoro impiegate per le singole produzioni/attività
+includendo sia le fasi strettamente produttive sia quelle accessorie (trasporto, commercializzazione). Le
+giornate lavoro sono da riferirsi esclusivamente a quelle svolte da personale interno ovvero il personale
+dipendente, interinale, stagionale e, infine, lo stesso imprenditore (o soci) e coadiuvanti famigliari.
+Non sono da quantificare nella manodopera i costi per le attività rese da personale esterno
+(consulenze e personale per lavorazioni esterne) che, invece, vanno riportate nella sezione
+dedicata agli altri costi.
+La maschera non è prevista per l’agricoltura modalità sintetico e per l’agroindustria.
+Categoria di ricavo Selezionare la categoria di appartenenza del prodotto/attività
+Ricavo Selezionare il prodotto/attività
+Giornate totali Indicare le giornate di lavoro complessivamente impiegate nell’anno.
+45
+[PAGE 47]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+Le giornate lavoro sono da riferirsi esclusivamente a quelle svolte da
+personale interno (vedi sopra).
+di cui aziendali Indicare le giornate lavoro coperte dall’imprenditore e/o coadiuvanti
+familiari (giornate che non comportano per l’azienda un costo
+esplicito).
+Limitatamente alle giornate dichiarate sulle produzioni vegetali, il sistema effettua un controllo di
+congruità rispetto ai dati di riferimento. Il controllo viene effettuato in termini di giornate di lavoro ad
+ettaro. A tal proposito si veda la Nota 3 - Dati di riferimento sulle produzioni vegetali
+Costo del personale
+In questa maschera va quantificato il costo del personale relativo alle seguenti tipologie di personale:
+- manodopera, relativamente al totale delle giornate extra-aziendali quantificate nella maschera
+precedente;
+- personale amministrativo dipendente, le cui giornate sono da quantificare nella presente maschera;
+- personale dirigente dipendente, le cui giornate sono da quantificare nella presente maschera.
+Non sono da quantificare il costo per le prestazioni professionali svolte da personale non dipendente e le
+prestazioni svolte dall’imprenditore, dai soci o dai famigliari se tale prestazione non si configura nell’ambito
+di un rapporto di lavoro subordinato.
+Descrizione Selezionare la tipologia di personale.
+(per la tipologia Manodopera) I campi sono compilati sulla base di quanto indicato nella maschera
+Fabbisogno giornate totali “Fabbisogno manodopera”
+Impiego giornate aziendali
+Impiego giornate extra-aziendali
+(per le tipologie “Amministrativi” e Indicare il numero di giornate svolte da personale interno all’azienda
+“Dirigenti”)
+Impiego giornate extra-aziendali
+Remunerazione media giornata Indicare i costi medi a giornata relativamente alla componente salari
+(€) e stipendi (comprensivi di tutti gli elementi fissi e variabili), al lordo
+delle imposte a carico dei dipendenti
+Oneri sociali medi per giornata Indicare gli oneri sociale a carico dell’impresa da corrispondere ai
+(€) diversi enti previdenziali e assicurativi (INPS, INAIL…)
+TFR Viene in automatico quantificato l’accantonamento al fondo Tfr
+(€) maturato nel complessivamente nell’anno
+Gestione fondo TFR
+La maschera consente di quantificare le liquidazioni del fondo TFR in caso di interruzione del rapporto di
+lavoro. Inoltre andrà indicato l’ammontare del fondo costituito nel corso degli anni precedenti la timeline
+considerata.
+Fondo TFR anno precedente Indicare l’ammontare del Fondo TFR maturato negli esercizi
+precedenti la redazione del business plan
+Fondo Viene visualizzato l’ammontare del Fondo maturato alla fine di
+(€) ciascuna anno, sulla base dell’ammontare iniziale del Fondo e degli
+accantonamenti successivi e degli utilizzi.
+Utilizzo Fondo Indicare l’ammontare delle liquidazioni del fondo in caso di
+(€) interruzione del rapporto di lavoro con i dipendenti.
+46
+[PAGE 48]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+Costo previdenza imprenditore
+Indicare i costi di previdenza e assicurativi (INPS, INAIL ecc.) corrisposti a favore dei soci lavoratori e dei
+familiari coadiuvanti se la prestazione svolta in azienda non si configura nell’ambito di un contratto di
+lavoro subordinato (in questo caso è necessario quantificare le giornate e il relativo costo all'interno della
+Costo del personale alla voce giornate extra-aziendali).
+Descrizione Descrivere il tipo di contributo
+Fondo Indicare l’ammontare corrisposto complessivamente nell’anno.
+(€)
+47
+[PAGE 49]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+G E -C
+ESTIONE XTRA ARATTERISTICA
+La sezione richiede la definizione delle operazioni dell’area non caratteristica, di quella straordinaria, di
+quella fiscale e la quantificazione delle voci contabili necessarie al bilanciamento Fonti e Impieghi dello
+stato patrimoniale.
+Menu – Oneri e proventi
+Oneri e proventi non caratteristici
+Rientrano in questa categoria le componenti ascrivibili all’area ordinaria ma che si qualificano per il
+carattere di accessorietà e residualità rispetto all’area caratteristica (attività agricola o agroindustriale).
+Sono da considerarsi proventi della gestione non caratteristica:
+- i proventi delle gestioni accessorie: fitti attivi; canoni attivi e royalties da brevetti, marchi, diritti di
+autore;
+- le plusvalenze da alienazione di beni strumentali impiegati nella normale attività produttiva
+dell’impresa. Viceversa la mancata verifica della suddetta condizione fa sì che la plusvalenza
+assuma carattere straordinario.
+- le sopravvenienze e insussistenze relative a valori stimati
+- i ricavi e proventi diversi non finanziari: sono quelle componenti positivi di reddito che non sono
+suscettibili di diversa e, soprattutto, più idonea collocazione.
+Dal lato dei costi, rientrano quei componenti negativi che presentano una natura tipicamente residuale e
+pertanto:
+- i costi delle gestioni accessorie (diverse da quelle finanziarie) che non abbiano natura di costi
+straordinari (minusvalenze da alienazione di beni strumentali, gestione e manutenzione di immobili
+civili, riparazione e manutenzione di macchinari concessi in locazione a terzi);
+- tutti i costi di natura tributaria non riconducibili all’attività caratteristica dell’impresa (imposte
+indirette, tasse e contributi vari).
+Oneri e proventi straordinari
+Rientrano in questa categoria gli oneri e proventi che hanno carattere di estraneità all’attività ordinaria.
+All’area straordinaria non può essere attribuito un contenuto specifico, altresì i suoi componenti devono
+essere individuati in via residuale, verificando che essi non possono essere fatti affluire in nessuna voce
+appartenente alle altre aree gestionali.
+Tuttavia è possibile individuare i seguenti requisiti:
+- componenti di reddito relativi a esercizi precedenti;
+- eventi fortuiti, casuali, indipendenti dalla volontà aziendale (p.e. indennizzi assicurativi escluse le
+merci, perdite su crediti);
+- eventi occasionali non riconducibili nelle specifiche voci della area ordinaria (p.e. alienazione di beni
+non strumentali, svalutazioni e rivalutazioni di natura straordinaria, plusvalenza da cessione di
+partecipazioni);
+Alla voce “Proventi straordinari” di Conto Economico viene in automatico valorizzata la quota di
+contributo in conto capitale sugli investimenti di competenza dell’anno. La competenza viene
+individuata sulla base della vita utile assegnata alle singole voci di investimento per le quali è stato
+indicato una percentuale di aiuto in conto capitale.
+48
+[PAGE 50]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+Menu - Gestione fiscale
+Permette la gestione del conto annuale IVA e delle imposte sul reddito.
+Gestione erario C/IVA
+Va indicata la posizione a credito o a debito del conto Iva alla fine di ciascun anno. Ai fini di tale calcolo è
+richiesto di quantificare l’ammontare complessivo dell’anno dell’iva pagata sugli acquisti e dell’iva
+percepita sulle vendite. Inoltre è possibile indicare i versamenti Iva effettuati nel corso dell’anno.
+IVA a credito Indicare l’ammontare dell’Iva sugli acquisti dell’anno (escluse le
+spese di investimento)
+IVA a credito Viene visualizzata l’Iva pagata sugli acquisti dichiarati nel piano
+su investimenti investimenti
+IVA a debito Indicare l’ammontare dell’Iva incassata sulle vendite dell’anno
+Saldo c/Iva dell’anno Viene calcolata la differenza tra Iva a credito e Iva a debito dell’anno.
+Importi versati nell’anno Indicare l’ammontare dei versamenti trimestrali Iva a debito
+effettuati nel corso dell’anno
+Erario c/Iva al 31/12 Viene calcolato il saldo al 31/12 del conto Iva, sulla base dell’Iva a
+credito, dell’iva a debito e dei versamenti effettuati nell’anno.
+Imposte sul reddito
+In questa maschera è necessario determinare il carico fiscale delle imposte sul reddito dell’esercizio, in base
+al regime fiscale al quale è sottoposta l’impresa.
+La voce imposte sul reddito comprende i tributi diretti sul reddito dell’esercizio e le altre imposte
+sostitutive di tali tributi.
+L’ammontare delle imposte dovute vanno quantificate sul reddito netto di esercizio restituito nei risultati di
+conto economico.
+Imposte dirette sul reddito Indicare l’ammontare delle imposte sul reddito dovute per il periodo
+(€)
+Altre imposte dirette Indicare l’ammontare delle imposte di altre imposte sul reddito
+dovute per il periodo
+Menu - Bilanciamento Fonti – Impieghi
+All’interno della maschera vanno eseguite le registrazioni di chiusura dei prospetti di stato patrimoniale
+consuntivi e previsionali. Si consiglia di eseguire la compilazione della maschera solo una volta che si
+ritiene di aver completato il caricamento delle maschere precedenti.
+Qualsiasi variazione sui dati inseriti nelle maschere precedenti richiederà il ricalcolo della
+quadratura di Stato Patrimoniale.
+49
+[PAGE 51]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+Come evidenziato dalle indicazioni riportate nella maschera, le informazioni da inserire nei campi numerici
+sono di tre tipi:
+1. voci di natura patrimoniale e finanziaria relative a posizioni attive o passive rivenienti dalle gestioni
+annuali precedenti il business plan (altri crediti a breve, ratei e risconti attivi, debiti verso istituti
+previdenziali, altri debiti a breve, ratei e risconti passivi);
+2. quantificazione del prelevamento utile;
+3. quadratura dei prospetti di Stato Patrimoniale mediante il calcolo del saldo di Cassa (voce
+dell’attivo) e del valore del Capitale proprio (voce del passivo).
+1. Compilazione delle voci di stato patrimoniale
+Le voci di stato patrimoniale su cui è possibile intervenire sono le seguenti:
+- Altri crediti a breve
+Indicare il valore dei crediti a breve relative alle gestioni precedenti: ad esempio i crediti verso i
+clienti in sofferenza.
+- Ratei e risconti attivi
+Indicare il valore dei ratei e risconti attivi delle gestioni precedenti, sulla base dell’informazione
+fornita dalla contabilità aziendale (il valore è da compilare solo in caso di azienda con bilancio).
+- Banca
+Indicare il valore delle liquidità di conto corrente disponibili al primo gennaio del primo anno della
+timeline. Fornire l’informazione solo se di importo rilevante e solo se è nota con certezza, in caso
+contrario tale valore verrà stimato con risultato dell’operazione di quadratura dello Stato
+patrimoniale.
+- Debiti verso istituti previdenziali
+Indicare il valore dei debiti delle gestioni precedenti, nei confronti degli istituti previdenziali per
+contributi dovuti riferiti ai dipendenti e/o al titolare/i dell’azienda.
+- Altri Debiti a breve
+50
+[PAGE 52]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+Indicare il valore dei debiti a breve relative alle gestioni precedenti: ad esempio i debiti a breve verso
+fornitori non ancora rimborsati.
+- Ratei e risconti passivi
+Indicare il valore dei ratei e risconti passivi delle gestioni precedenti, sulla base dell’informazione
+fornita dalla contabilità aziendale (il valore è da compilare solo in caso di azienda con bilancio)
+Tale compilazione non è prevista nel caso di business plan configurati come “nuova iniziativa”.
+2. Prelevamento Utile
+Indicare l’ammontare di utile prelevato negli anni consuntivi o che ci si attende di prelevare negli anni
+previsionali (in funzione del risultato di reddito netto delle singole gestioni annuali).
+Il prelevamento dell’utile rappresenta la remunerazione per il lavoro prestato in azienda dall’imprenditorie
+e dai suoi coadiuvanti famigliari (nel caso questi ultimi non prestino attività lavorativa a titolo di
+dipendente) e la remunerazione del capitale investito in azienda dall’imprenditore o dei soci (in caso di
+società).
+Per la determinazione di tale ammontare bisogna pertanto considerare non solo l’ammontare di
+utile sufficiente a remunerare l’imprenditore (o i soci) e i coadiuvanti per il lavoro prestato in
+azienda ma anche le risorse liquide, generate dall’attività aziendale, che vengono definitivamente
+distratte dall’imprenditore a titolo di remunerazione del capitale investito per destinarlo ad
+attività/scopi che non rientrano tra quelli specifici dell’attività d’impresa.
+L’importo massimo di prelevamento utile che è possibile indicare, per ciascuno degli anni della timeline,
+non può superare l’importo complessivo dell’utile netto dell’esercizio (voce di Conto economico) e del
+totale Riserve dell’anno (voce di Stato patrimoniale). Si ricorda che le riserve sono date dagli utili non
+prelevati negli anni precedenti.
+3. Quadratura dello stato patrimoniale (funzione di bilanciamento automatico)
+La quadratura è finalizzata alla quantificazione della voce di Cassa (voce dell’attivo) e della voce Capitale
+proprio (voce del passivo).
+Qualsiasi modifica sui dati delle maschere, eseguita successivamente alla quadratura, comporterà
+una variazione dei saldi a stato patrimoniale e, di conseguenza, richiederà che venga rieseguita la
+quadratura dello stesso.
+Per la quadratura è possibile procedere utilizzando la funzione di bilanciamento automatico oppure
+eseguendo un calcolo manuale delle voci di bilancio interessate.
+Funzione di Bilanciamento automatico
+Per eseguire la funzione è sufficiente cliccare sul pulsante presente nella pagina
+La logica opera su tutti gli anni della timelime visualizzati nella pagina ed esegue il calcolo del Capitale
+proprio e della Cassa restituendo uno stato patrimoniale quadrato (Totale Impieghi=Totale Fonti).
+Le voci vengono calcolate nel rispetto dei seguenti criteri:
+- per le aziende senza bilancio (contabilità semplificata), il Capitale proprio negli anni consuntivi
+viene calcolato sul valore netto contabile delle poste di stato patrimoniale. Tale criterio prevede la
+determinazione dell’ammontare Capitale proprio come differenza tra Totale Impieghi (comprese le
+Liquidità immediate) e Totale Fonti che risultano dallo stato patrimoniale del primo anno della
+51
+[PAGE 53]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+time-line. Rispetto a questo valore di stima al primo anno consuntivo del business plan, negli anni
+successivi sono ammessi solo aumenti di capitale (e non riduzioni) sulla base di quanto dichiarato
+nella maschera Piano di copertura in merito a versamenti di nuovo capitale;
+- per le aziende con bilancio (contabilità ordinaria), il Capitale proprio consuntivo viene dedotto dallo
+stato patrimoniale dell’ultimo esercizio consuntivo. Per gli anni previsionali, sono ammessi solo
+aumenti di capitale proprio (e non riduzioni) sulla base di quanto dichiarato nella maschera Piano di
+copertura in merito a versamenti di nuovo capitale;
+- il saldo di Cassa viene calcolato come differenza tra Totale Fonti (incluso il Capitale proprio
+dell’anno calcolato secondo i due punti precedenti) e Totale Impieghi. Per i soli anni previsionali,
+tale differenza può condurre a valori negativi di Cassa. La variazione di Cassa che interviene tra
+due anni consecutivi, coinciderà sempre con il risultato complessivo di Cash flow quantificato per
+l’anno (evidenziato nello schema di Cash flow consultabile dalla scheda Risultati);
+Per un approfondimento sul valore della liquidità che risulta dal bilanciamento automatico si veda la Nota 7
+- La liquidità calcolata come risultato del bilanciamento
+Nota 7 - La liquidità calcolata come risultato del bilanciamento automatico
+L’ammontare di Cassa determinato come risultato del Bilanciamento rappresenta lo stock di
+liquidità immediata (saldo di Cassa e di Banca) che risulta in azienda al 31/12 come risultato della
+gestione aziendale complessiva dell’ultimo anno e degli anni precedenti.
+Il valore di liquidità che risulta dalla procedura di bilanciamento è funzione delle diverse aree della
+gestione:
+- Gestione operativa che dipende dal risultato economico sintetizzato nel Margine operativo lordo
+(vedi Conto economico), dal pagamento dei debiti verso i fornitori e dall’incasso dei crediti da
+parte dei clienti;
+- Gestione finanziaria che attiene alle operazioni di rimborso di finanziamenti di breve, medio o
+lungo periodo, all’incasso di aiuti pubblici sugli investimenti
+- Gestione del patrimonio che attiene a nuove spese di investimento, ad operazioni di
+disinvestimento, alla politica di prelevamento degli utili, ad aumenti o riduzioni di Capitale
+proprio.
+Bilanciamento manuale
+La metodologia da seguire nella compilazione manuale delle voci è sintetizzata nei seguenti punti:
+a) Indicare l’ammontare di Capitale proprio per il primo anno del piano;
+b) Indicare gli aumenti di Capitale proprio, eventualmente intervenuti negli anni successivi al primo;
+c) Calcolare per differenza l’ammontare delle Liquidità immediate per tutti gli anni del piano.
+a) Indicare gli aumenti di Capitale proprio per il primo anno consuntivo
+L’importo di Capitale proprio da imputare agli anni consuntivi è dato dall’ammontare del capitale investito
+dall’imprenditore (o dai soci in caso di società) nel corso di tutti gli anni di vita dell’impresa, a titolo di
+apporto iniziale di Capitale sociale e di successivi aumenti, sotto forma di apporti in natura o in denaro. Si
+tenga anche conto degli importi di capitale proprio rimborsati all’imprenditore (o ai soci)
+Se non si riescono a reperire sufficienti informazioni su quale sia l’ammontare di capitale
+storicamente versato in azienda, è possibile optare per il criterio di determinazione del Capitale
+proprio a valori netti contabili.
+52
+[PAGE 54]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+Tale criterio prevede la determinazione dell’ammontare di Capitale proprio come differenza tra
+Totale Impieghi (comprese le Liquidità immediate) e Totale Fonti che risultano dallo stato
+patrimoniale del primo anno del piano.
+b) Indicare l’ammontare di Capitale proprio per gli anni successivi
+Il Capitale proprio da indicare per gli anni successivi al primo corrisponde al capitale proprio del primo anno
+rettificato in aumento per effetto dei nuovi apporti di capitale da parte dell’imprenditore. Per gli anni
+previsionali, tale importo è indicato alla voce “Versamenti di capitale” della maschera “Piano di copertura”.
+In generale, per gli anni previsionali non sono ammesse variazioni in diminuzione del Capitale
+proprio rispetto all’anno precedente. Tale ipotesi infatti è riconducibile ad operazioni straordinarie
+sul capitale sociale non compatibili con un piano di sviluppo d’impresa, salvo precisa giustificazione.
+La variazione è ammessa solo per gli anni consuntivi, ad esempio per l’uscita di un socio, riduzione
+del Capitale proprio per esubero, ridimensionamento dell’attività aziendale.
+Se per gli anni successivi al primo non si prevedono aumenti di capitale da parte dell’imprenditore, andrà
+riportato in tutti gli anni lo stesso ammontare di capitale determinato per il primo anno.
+c) Calcolare l’ammontare di Liquidità immediate per tutti gli anni della timeline
+Una volta eseguite le registrazioni descritte nei precedenti punti A e B è possibile procedere alla
+quantificazione della voce Cassa/Banca.
+Le liquidità di cassa/banca andrà calcolata come differenza tra Totale Impieghi e Totale Fonti di stato
+patrimoniale dell’anno.
+53
+[PAGE 55]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+R F
+ISULTATI INALI
+Conto economico
+Sono visualizzati i risultati economici di esercizio all'interno di uno schema di
+conto economico riclassificato.
+Lo schema riporta gli ultimi due anni a consuntivo, nel caso di un progetto di sviluppo di impresa, e gli anni
+previsionali fino all'anno a regime (indicato nella maschera Info progetto).
+I risultati sono elaborati sulla base dei dati inseriti nelle maschere delle diverse aree della gestione.
+Stato patrimoniale
+Sono visualizzati i dati delle consistenze patrimoniali e finanziarie al 31/12 di ciascun esercizio, all'interno
+dello schema di Stato patrimoniale riclassificato.
+Lo schema riporta gli ultimi due anni a consuntivo, nel caso di un progetto di sviluppo di impresa, e gli anni
+previsionali fino all'anno a regime (indicato nella maschera Info progetto).
+I risultati sono elaborati sulla base dei dati inseriti nelle maschere delle diverse aree della gestione.
+Cash flow
+Prospetti del rendiconto finanziario elaborati sulla base dei dati esposti nelle precedenti sezioni. Lo schema
+evidenzia i flussi di cassa che si generano complessivamente
+nei singoli esercizi fino all'anno di regime, distinti per gestione operativa, patrimoniale e finanziaria.
+Indicatori economico-finanziari
+Sono esposti i principali indici di redditività, finanziari ed economici. Gli indici sono calcolati confrontando
+grandezze di reddito, di capitale e valori tecnici che si registrano al 31/12 di ciascun anno.
+Ai fini del calcolo degli indici di redditività sono stati considerati i valori medi di capitale dell’anno corrente
+e dell’anno precedente.
+Prima di analizzare i risultati di stato patrimoniale, rendiconto finanziario e gli indici di bilancio è
+necessario eseguire l’operazione di bilanciamento dello stato patrimoniale, da effettuarsi
+attraverso la compilazione della maschera Bilanciamento fonti-impieghi.
+L'operazione di bilanciamento effettua il calcolo del valore delle liquidità immediate e del Capitale
+proprio sulla base delle consistenze patrimoniali e finanziarie e dei risultati economici al 31/12 di
+ciascun anno.
+Rendimento Globale
+Il rendimento globale è una scheda di output che riporta il risultato positivo o negativo rispetto al
+raggiungimento degli obiettivi di performance globale/condizioni di ammissibilità stabiliti dal bando di
+misura PSR.
+I risultati sono quantificati sulla base dei dati inseriti nell maschere e di quanto riportato nella maschera
+Perfomance se prevista.
+Il contenuto della pagina e le logiche di calcolo dei risultati sono uniformati alle regole stabile nel bando di
+Misura in corso al momento della compilazione del business plan.
+Gli obiettivi riportati nella pagina possono, a seconda del bando, far riferimento a requisiti minimi di
+ammissibilità alla domanda oppure a specifici criteri di punteggio del progetto. A tale proposito si rimanda
+a quanto previsto nei rispettivi bandi.
+L'indicatore globale di performance restituisce un risultato "Migliora/Non Migliora " rispetto al
+raggiungimento dei requisiti minimi.
+54
+[PAGE 56]
+etnetu
+elaunaM
+-
+RSP
+LOPB
+S I
+ERVIZI NTEGRATI
+Scheda Credito
+NB: i contenuti di questa scheda rappresentato uno strumento a supporto della consulenza e non sono da
+ritenersi rilevanti ai fini delle istruttorie regionali di valutazione del business plan presentati su bandi PSR.
+Rating ISMEA
+Ismea ha realizzato in partnership con Moody's KMV il primo sistema di rating specifico per le aziende
+agricole ed agroalimentari italiane. I modelli di rating utilizzano le avanzate tecnologie di analisi e stima
+delle insolvenze di Moody's KMV e sono basati sul complesso di dati settoriali che costituiscono il
+patrimonio informativo dell'Ismea. La finalità di tali modelli è di monitorare l'affidabilità e la solidità delle
+aziende che operano nei vari comparti dell'agricoltura italiana con l'obiettivo di facilitare l'accesso al credito
+delle aziende agricole e di fornire un valido strumento agli istituti finanziari nei processi interni di
+valutazione del rischio nel rispetto degli accordi di Basilea.
+Con BPOL-RRN puoi ottenere il Rating della tua impresa sulla base dei dati dichiarati nel Business Plan. In
+particolare, il rating sarà calcolato sui dati degli ultimi due esercizi consuntivi.
+Per utilizzare il servizio è sufficiente, una volta completato il Business Plan, accedere all'area dedicata e
+attivare la procedura di calcolo. La procedura interroga in tempo reale il modello di Rating e restituisce il
+punteggio della tua impresa.
+55
