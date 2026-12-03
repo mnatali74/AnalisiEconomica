@@ -1,12 +1,48 @@
-# AnalisiEconomica - Scheda di Rilevazione Dati
+# AnalisiEconomica - Scheda di Rilevazione Dati e Analisi Business Plan
 
-Applicazione che genera la **Scheda di Rilevazione Dati** del progetto di consulenza
-finanziaria *"Dare credito all'idea"*, integrando il **Rapporto Tecnico Check Up 2A.11.1**.
+Applicazione in due fasi:
+
+- **Fase 1 - Scheda di Rilevazione Dati**: genera la scheda del progetto di consulenza
+  finanziaria *"Dare credito all'idea"*, integrando il **Rapporto Tecnico Check Up 2A.11.1**.
+- **Fase 2 - Analisi Business Plan**: analizza il business plan secondo la metodologia
+  **BPOL (Business Plan On Line ISMEA/ABI)**, di cui replica i quadri riclassificati e gli
+  indicatori economico-finanziari (vedi [docs/bpol/struttura_bpol.md](docs/bpol/struttura_bpol.md)).
+
+Nota: il BPOL è un applicativo web proprietario ISMEA (non open source); la fase 2 ne
+riimplementa autonomamente gli schemi partendo dalla documentazione metodologica pubblica
+scaricata in `docs/bpol/`.
 
 L'applicazione carica il **Fascicolo Aziendale** in PDF, estrae i dati con le funzioni
 strutturate nel repository [`Consulenza`](https://github.com/mnatali74/Consulenza)
 (estrazione anagrafica, composizione zootecnica e piano di coltivazione/particelle
 catastali con pdfplumber) e produce una scheda PDF precompilata.
+
+## Fase 2 - Analisi Business Plan (BPOL)
+
+Il tab "Analisi Business Plan" carica un business plan in JSON (vedi `modello_bp_demo.json`)
+e produce:
+
+- **Conto economico a valore aggiunto** scalare (PLV, VA, MOL, RO, risultato lordo, reddito netto)
+- **Stato patrimoniale riclassificato** a sezioni contrapposte con verifica di quadratura
+- **Cash flow annuale** per aree (operativa, patrimoniale, finanziaria)
+- **Indicatori economico-finanziari**: ROE, ROI, VA/PLV, MOL/PLV, autofinanziamento,
+  indebitamento, margine strutturale, liquidità corrente, DSCR
+- **Valutazione"Migliora/Non migliora"** rispetto a soglie configurabili (`business_plan.SOGLIE_DEFAULT`)
+
+Uso da codice:
+
+```python
+import json
+from business_plan import analizza_business_plan
+
+piano = json.load(open("modello_bp_demo.json"))
+risultati = analizza_business_plan(piano)
+print(risultati[0]["indici"])
+```
+
+La struttura completa dei quadri e degli indici BPOL è documentata in
+[docs/bpol/struttura_bpol.md](docs/bpol/struttura_bpol.md), con i documenti
+fonte ISMEA/Rete PAC in `docs/bpol/`.
 
 ## Struttura della scheda generata
 
