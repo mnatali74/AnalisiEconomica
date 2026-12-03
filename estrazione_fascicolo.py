@@ -88,13 +88,36 @@ def estrai_anagrafica(pdf, max_pagine=3):
     denominazione = trova_campo(r"(?:Denominazione|Ragione\s+sociale|Ditta|Titolare)\s*:?\s*(.{2,80}?)(?=\s*\||\s*CUAA|\s*Partita|\s*C\.?U\.?A\.?A|\n|$)")
     indirizzo = trova_campo(r"(?:Indirizzo|Sede|Residenza)\s*:?\s*(.{2,120}?)(?=\s*\||\s*PEC|\s*Mail|\s*Telefono|\n|$)")
     comune = trova_campo(r"(?:COMUNE|Comune)\s*:?\s*\n?([A-Z'][A-Za-z' ]+)\n") or trova_campo(r"(?:Comune)\s*:?\s*([A-Z'][A-Za-z' ]{2,40})")
+    if comune == "N/D":
+        match_sede = re.search(r"\b\d{5}\s+([A-Z'\u00c0-\u00d9][A-Za-z'\u00c0-\u00ff ]+?)\s*\([A-Z]{2}\)", testo)
+        if match_sede:
+            comune = match_sede.group(1).strip()
+
+    forma_giuridica = trova_campo(r"Forma\s+giuridica\s*:?\s*(.{2,60}?)(?=\s*\||\n|$)")
+    pec = trova_campo(r"PEC\s*:?\s*([\w.\-]+@[\w.\-]+)")
+    mail = trova_campo(r"(?:Mail|E-?mail)\s*:?\s*([\w.\-]+@[\w.\-]+)")
+    telefono = trova_campo(r"(?:Telefono|Tel\.?|Cellulare)\s*:?\s*(\+?[\d\s/.]{6,20}?)(?=\s*\||\s*Mail|\s*PEC|\s*Fax|\n|$)")
+    ateco = trova_campo(r"(?:Codice\s*)?ATECO\s*:?\s*([A-Z0-9.]{2,15})")
+    ote = trova_campo(r"\bOTE\s*:?\s*([A-Z0-9]{2,15})")
+    data_inizio = trova_campo(r"(?:Data\s*)?Inizio\s+attivit[a\u00e0]'?\s*:?\s*(\d{2}/\d{2}/\d{4})")
+    matricola_inps = trova_campo(r"Matricola\s*INPS\s*:?\s*([A-Z0-9]{5,20})")
+    mandato_caa = trova_campo(r"(?:Mandato\s*CAA|Mandatario\s*CAA|CAA)\s*:?\s*(.{2,60}?)(?=\s*\||\n|$)")
 
     return {
         "cuaa": cuaa,
         "partita_iva": partita_iva,
         "denominazione": denominazione,
         "indirizzo": indirizzo,
-        "comune": comune
+        "comune": comune,
+        "forma_giuridica": forma_giuridica,
+        "pec": pec,
+        "mail": mail,
+        "telefono": telefono,
+        "ateco": ateco,
+        "ote": ote,
+        "data_inizio_attivita": data_inizio,
+        "matricola_inps": matricola_inps,
+        "mandato_caa": mandato_caa,
     }
 
 
@@ -159,6 +182,55 @@ def estrai_composizione_zootecnica(pdf):
             break
 
     return dataset_zootecnia
+
+
+RE_DATA = r"\d{2}/\d{2}/\d{4}"
+RE_CANONE = r"(\d{1,3}(?:\.\d{3})*(?:,\d{2})?)\s*(?:EUR|\u20ac|euro)"
+RE_CANONE_LABEL = r"Canone\s*:?\s*(\d{1,3}(?:\.\d{3})*(?:,\d{2})?)"
+
+
+def estrai_affitti(pdf):
+    """Estrae i contratti di affitto (in essere o scaduti) dal fascicolo.
+
+    Individua le sezioni di conduzione/affitto del fascicolo e ricava
+    da ciascuna riga protocollo, comuni, date di inizio/fine e canone annuo.
+    I campi non riconosciuti restano vuoti e vanno completati in azienda.
+    """
+    contratti = []
+    in_sezione = False
+    for pagina in pdf.pages:
+        testo = pagina.extract_text() or ""
+        for riga in testo.split("\n"):
+            riga_s = riga.strip()
+            r_upper = riga_s.upper()
+            if any(k in r_upper for k in ("AFFITTI", "AFFITTO", "CONDUZIONE", "CONTRATT")):
+                in_sezione = True
+                continue
+            if not in_sezione:
+                continue
+            if not riga_s or re.match(r"^[\s|]+$", riga_s):
+                continue
+            if re.match(r"^[A-Z ]{10,}$", riga_s) and not re.search(RE_DATA, riga_s):
+                break
+            date = re.findall(RE_DATA, riga_s)
+            match_canone = re.search(RE_CANONE, riga_s) or re.search(RE_CANONE_LABEL, riga_s, re.IGNORECASE)
+            if not date and not match_canone:
+                continue
+            match_prot = re.search(r"\b(\d{4,8}/\d{2,4}|[A-Z]{0,3}\d{6,12})\b", riga_s)
+            comuni = re.findall(r"\b([A-Z][A-Za-z' ]+)(?=\s*\([A-Z]{2}\))", riga_s)
+            if not match_prot and not date and not comuni and contratti and match_canone:
+                contratti[-1]["canone"] = match_canone.group(1)
+                continue
+            contratti.append({
+                "protocollo": match_prot.group(1) if match_prot else "",
+                "forma": "Affitto",
+                "controparte": "",
+                "comuni": ", ".join(comuni)[:60],
+                "inizio": date[0] if date else "",
+                "fine": date[1] if len(date) > 1 else "",
+                "canone": match_canone.group(1) if match_canone else "",
+            })
+    return contratti
 
 
 def converti_superficie(sup_str):
@@ -345,6 +417,7 @@ def estrai_dati_fascicolo(file_path):
 
         zoo = estrai_composizione_zootecnica(pdf)
         appz = estrai_piano_coltivazione(pdf)
+        affitti = estrai_affitti(pdf)
 
     if not appz:
         raise DatiMancantiError(
@@ -362,4 +435,5 @@ def estrai_dati_fascicolo(file_path):
         "riepilogo_comuni": riepilogo_comuni(appz),
         "superficie_totale_ha": superficie_totale(appz),
         "totale_capi": totale_capi(zoo),
+        "affitti": affitti,
     }

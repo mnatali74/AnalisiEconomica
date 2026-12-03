@@ -92,6 +92,10 @@ def _tabella(pdf, intestazioni, righe, larghezze):
     pdf.ln(2)
 
 
+def _valore(valore):
+    return "________________" if not valore or valore == "N/D" else str(valore)
+
+
 def genera_scheda(dati, out_path="Scheda_Rilevazione_Dati.pdf",
                   n_visita="", data_visita="____/____/____",
                   ora_entrata="", ora_uscita="", nome_consulente=""):
@@ -157,15 +161,15 @@ def genera_scheda(dati, out_path="Scheda_Rilevazione_Dati.pdf",
             ["Partita IVA", piva, "Fascicolo AGEA", CB],
             ["CUAA", cuaa, "Fascicolo AGEA", CB],
             ["Sede / indirizzo", anag.get("indirizzo", "________________"), "Fascicolo AGEA", CB],
-            ["Comune", anag.get("comune", "________________"), "Fascicolo AGEA", CB],
-            ["Forma giuridica", "________________", "Fascicolo AGEA", CB],
-            ["PEC", "________________", "Fascicolo AGEA", CB],
-            ["Telefono", "________________", "Dati azienda", CB],
-            ["Codice ATECO", "________________", "Fascicolo AGEA", CB],
-            ["OTE", "________________", "Fascicolo AGEA", CB],
-            ["Data inizio attivita'", "________________", "Fascicolo AGEA", CB],
-            ["Matricola INPS", "________________", "Fascicolo AGEA", CB],
-            ["Mandato CAA", "________________", "Fascicolo AGEA", CB],
+            ["Comune", _valore(anag.get("comune")), "Fascicolo AGEA", CB],
+            ["Forma giuridica", _valore(anag.get("forma_giuridica")), "Fascicolo AGEA", CB],
+            ["PEC", _valore(anag.get("pec")), "Fascicolo AGEA", CB],
+            ["Telefono", _valore(anag.get("telefono")), "Dati azienda", CB],
+            ["Codice ATECO", _valore(anag.get("ateco")), "Fascicolo AGEA", CB],
+            ["OTE", _valore(anag.get("ote")), "Fascicolo AGEA", CB],
+            ["Data inizio attivita'", _valore(anag.get("data_inizio_attivita")), "Fascicolo AGEA", CB],
+            ["Matricola INPS", _valore(anag.get("matricola_inps")), "Fascicolo AGEA", CB],
+            ["Mandato CAA", _valore(anag.get("mandato_caa")), "Fascicolo AGEA", CB],
         ],
         [38, 92, 42, 18],
     )
@@ -204,9 +208,19 @@ def genera_scheda(dati, out_path="Scheda_Rilevazione_Dati.pdf",
     )
 
     pdf.sotto_titolo("B3 - Registro degli affitti e conduzione (da Fascicolo AGEA)")
-    righe_affitti = [[str(i + 1), "", "", "", "", "", "", "", CB] for i in range(4)]
+    affitti = dati.get("affitti", [])
+    righe_affitti = [
+        [str(i + 1), a.get("protocollo", ""), a.get("forma", ""), a.get("controparte", ""),
+         a.get("comuni", ""), a.get("inizio", ""), a.get("fine", ""), a.get("canone", ""), CB]
+        for i, a in enumerate(affitti)
+    ]
+    n_libere = max(4 - len(righe_affitti), 2)
+    righe_affitti += [[str(len(righe_affitti) + i + 1), "", "", "", "", "", "", "", CB] for i in range(n_libere)]
     _tabella(pdf, ["#", "Protocollo AGEA", "Forma", "Controparte / Proprietario", "Comuni", "Inizio", "Fine", "Canone annuo (EUR)", "Verif."],
              righe_affitti, [8, 32, 18, 40, 30, 16, 16, 22, 14])
+    if not affitti:
+        pdf.linea_liberi("Nessun contratto di affitto individuato nel fascicolo: inserire i contratti in essere "
+                         "o scaduti nell'ultimo anno (protocollo, controparte, comuni, date, canone).")
     pdf.linea_checkbox(
         f"Conduzione: {CB} proprieta'   {CB} affitto   {CB} comodato   {CB} altra forma.   "
         "Contratti in scadenza nei prossimi 24 mesi (fattore di rischio continuita' produttiva): ______________________"
@@ -219,7 +233,7 @@ def genera_scheda(dati, out_path="Scheda_Rilevazione_Dati.pdf",
     voci_ce = ["Ricavi / PLV dichiarata (EUR)", "Contributi PAC (EUR)", "Costi totali (EUR)",
                "EBITDA (EUR)", "Risultato netto (EUR)", "Posizione fiscale (debiti tributari)",
                "Posizione contributiva INPS (debiti)"]
-    righe_ce = [[voce, "________", "________", "________", CB + " Dichiarazione / AGEA", CB] for voce in voci_ce]
+    righe_ce = [[voce, "________", "________", "________", CB, CB] for voce in voci_ce]
     _tabella(pdf, ["Voce", "Anno -3", "Anno -2", "Anno -1", "Fonte", "Acquisito"],
              righe_ce, [56, 24, 24, 24, 36, 20])
     pdf.linea_checkbox(
