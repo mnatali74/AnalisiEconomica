@@ -1,0 +1,11 @@
+# Dipendenze per l'applicazione Scheda di Rilevazione Dati
+# Versione: 1.0
+
+# Parsing PDF (Fascicolo Aziendale)
+pdfplumber>=0.10.0
+
+# Creazione PDF (Scheda di Rilevazione Dati)
+fpdf2>=2.7.9
+
+# Interfaccia web
+gradio>=4.0.0
